@@ -1,0 +1,5 @@
+# heavy source files (re-creatable from the .fig)
+design/idomods.fig
+design/fig/
+design/img/
+tools/node_modules/

@@ -1,0 +1,19 @@
+{
+  "name": "sollux-landing-tools",
+  "private": true,
+  "description": "Dev tools: .fig decoding, asset export, build and the overlay/numeric test. The website itself needs none of this.",
+  "scripts": {
+    "fig:decode": "node fig/decode.js",
+    "fig:assets": "node fig/export-assets.js",
+    "fig:reference": "node fig/render-reference.js",
+    "fig:spec": "node fig/spec.js",
+    "build": "node build.js",
+    "test": "node test.js"
+  },
+  "devDependencies": {
+    "fzstd": "0.1.1",
+    "kiwi-schema": "0.5.0",
+    "puppeteer-core": "23.11.1",
+    "sharp": "0.33.5"
+  }
+}
