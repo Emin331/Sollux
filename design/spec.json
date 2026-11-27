@@ -1,0 +1,6838 @@
+{
+ "1:505": {
+  "name": "Landingp page",
+  "type": "FRAME",
+  "x": 0,
+  "y": 0,
+  "w": 1920,
+  "h": 4048,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:506": {
+  "name": "HERO Baner",
+  "type": "FRAME",
+  "x": 0,
+  "y": 0,
+  "w": 1920,
+  "h": 1080,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   0,
+   16,
+   0,
+   16
+  ]
+ },
+ "1:507": {
+  "name": "Container",
+  "type": "FRAME",
+  "x": 160,
+  "y": 361,
+  "w": 1600,
+  "h": 358,
+  "layout": "VERTICAL",
+  "gap": 38,
+  "padding": [
+   64,
+   0,
+   64,
+   0
+  ]
+ },
+ "1:508": {
+  "name": "Content",
+  "type": "FRAME",
+  "x": 160,
+  "y": 425,
+  "w": 1600,
+  "h": 230,
+  "layout": "VERTICAL",
+  "gap": 32,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:509": {
+  "name": "Title",
+  "type": "FRAME",
+  "x": 160,
+  "y": 425,
+  "w": 1600,
+  "h": 147,
+  "layout": "VERTICAL",
+  "gap": 16,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:510": {
+  "name": "Bestsellery SOLLUX",
+  "type": "TEXT",
+  "x": 160,
+  "y": 425,
+  "w": 1600,
+  "h": 19,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Bestsellery SOLLUX",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 16,
+  "lineHeight": 19.2,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:511": {
+  "name": "Kolor i forma w nowym świetle",
+  "type": "TEXT",
+  "x": 160,
+  "y": 460,
+  "w": 1600,
+  "h": 112,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Kolor i forma\nw nowym świetle",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 56,
+  "lineHeight": 56,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:512": {
+  "name": "Button",
+  "type": "FRAME",
+  "x": 160,
+  "y": 604,
+  "w": 198,
+  "h": 51,
+  "fill": "#f2bf25",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   16,
+   24,
+   16,
+   24
+  ]
+ },
+ "1:513": {
+  "name": "Sprawdź bestsellery",
+  "type": "TEXT",
+  "x": 184,
+  "y": 620,
+  "w": 150,
+  "h": 19,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Sprawdź bestsellery",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 16,
+  "lineHeight": 19.2,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "CENTER"
+ },
+ "1:514": {
+  "name": "Circle button",
+  "type": "FRAME",
+  "x": 1800,
+  "y": 516,
+  "w": 48,
+  "h": 48,
+  "fill": "#101011",
+  "fillAlpha": 0.2,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:515": {
+  "name": "arrow-right",
+  "type": "FRAME",
+  "x": 1812,
+  "y": 528,
+  "w": 24,
+  "h": 24
+ },
+ "1:516": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1818,
+  "y": 534,
+  "w": 12,
+  "h": 12.01,
+  "fill": "#e7e7e7",
+  "fillAlpha": 1
+ },
+ "1:517": {
+  "name": "Circle button",
+  "type": "FRAME",
+  "x": 72,
+  "y": 516,
+  "w": 48,
+  "h": 48,
+  "fill": "#101011",
+  "fillAlpha": 0.2,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:518": {
+  "name": "arrow-left",
+  "type": "FRAME",
+  "x": 84,
+  "y": 528,
+  "w": 24,
+  "h": 24
+ },
+ "1:519": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 90,
+  "y": 534,
+  "w": 12,
+  "h": 12.01,
+  "fill": "#e7e7e7",
+  "fillAlpha": 1
+ },
+ "1:520": {
+  "name": "Progress bar",
+  "type": "FRAME",
+  "x": 894,
+  "y": 1046,
+  "w": 132,
+  "h": 2,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:521": {
+  "name": "Div",
+  "type": "FRAME",
+  "x": 894,
+  "y": 1046,
+  "w": 64,
+  "h": 2,
+  "fill": "#f2bf25",
+  "fillAlpha": 1,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:522": {
+  "name": "Div",
+  "type": "FRAME",
+  "x": 962,
+  "y": 1046,
+  "w": 64,
+  "h": 2,
+  "fill": "#e7e7e7",
+  "fillAlpha": 0.5,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:524": {
+  "name": "Trustmate badge",
+  "type": "FRAME",
+  "x": 1585,
+  "y": 1001,
+  "w": 263,
+  "h": 47,
+  "fill": "#101011",
+  "fillAlpha": 0.4,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 12,
+  "padding": [
+   12,
+   24,
+   12,
+   24
+  ]
+ },
+ "1:525": {
+  "name": "Rate",
+  "type": "FRAME",
+  "x": 1609,
+  "y": 1013,
+  "w": 54,
+  "h": 23,
+  "layout": "HORIZONTAL",
+  "gap": 2,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:526": {
+  "name": "4.8",
+  "type": "TEXT",
+  "x": 1609,
+  "y": 1013,
+  "w": 32,
+  "h": 23,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "4.8",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 21,
+  "lineHeight": 23.1,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:527": {
+  "name": "Frame 12",
+  "type": "FRAME",
+  "x": 1643,
+  "y": 1014.5,
+  "w": 20,
+  "h": 20
+ },
+ "1:528": {
+  "name": "Group 1",
+  "type": "FRAME",
+  "x": 1646.33,
+  "y": 1016.08,
+  "w": 14.17,
+  "h": 16.67
+ },
+ "1:529": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1648.83,
+  "y": 1016.08,
+  "w": 10.83,
+  "h": 16.67
+ },
+ "1:530": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1653,
+  "y": 1018.58,
+  "w": 7.5,
+  "h": 10.83
+ },
+ "1:531": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1646.33,
+  "y": 1021.91,
+  "w": 2.5,
+  "h": 4.17
+ },
+ "1:532": {
+  "name": "Uwielbiany przez klientów",
+  "type": "TEXT",
+  "x": 1675,
+  "y": 1017.5,
+  "w": 149,
+  "h": 14,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Uwielbiany przez klientów",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:533": {
+  "name": "Navbar",
+  "type": "FRAME",
+  "x": 0,
+  "y": 0,
+  "w": 1920,
+  "h": 84,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ "1:534": {
+  "name": "Content",
+  "type": "FRAME",
+  "x": 160,
+  "y": 16,
+  "w": 1600,
+  "h": 52,
+  "layout": "HORIZONTAL",
+  "gap": 64,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:535": {
+  "name": "Logo + Links",
+  "type": "FRAME",
+  "x": 160,
+  "y": 18,
+  "w": 810,
+  "h": 48,
+  "layout": "HORIZONTAL",
+  "gap": 64,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:536": {
+  "name": "Logo SOLLUX",
+  "type": "FRAME",
+  "x": 160,
+  "y": 18,
+  "w": 150,
+  "h": 48
+ },
+ "1:537": {
+  "name": "Union svg",
+  "type": "BOOLEAN_OPERATION",
+  "x": 160,
+  "y": 30.79,
+  "w": 149.83,
+  "h": 22,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:538": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 160,
+  "y": 30.8,
+  "w": 22.39,
+  "h": 21.97,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:539": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 185.74,
+  "y": 30.8,
+  "w": 22.38,
+  "h": 21.97,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:540": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 211.47,
+  "y": 30.8,
+  "w": 20.58,
+  "h": 21.97,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:541": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 235.4,
+  "y": 30.8,
+  "w": 20.58,
+  "h": 21.97,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:542": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 259.33,
+  "y": 30.79,
+  "w": 22.41,
+  "h": 22,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:543": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 285.09,
+  "y": 30.79,
+  "w": 24.74,
+  "h": 22,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:544": {
+  "name": "Links",
+  "type": "FRAME",
+  "x": 374,
+  "y": 33.5,
+  "w": 596,
+  "h": 17,
+  "layout": "HORIZONTAL",
+  "gap": 32,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:545": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 374,
+  "y": 33.5,
+  "w": 65,
+  "h": 17,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:546": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 374,
+  "y": 33.5,
+  "w": 45,
+  "h": 17,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:547": {
+  "name": "Lampy",
+  "type": "TEXT",
+  "x": 374,
+  "y": 33.5,
+  "w": 45,
+  "h": 17,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Lampy",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 14,
+  "lineHeight": 16.8,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:548": {
+  "name": "angle-down",
+  "type": "FRAME",
+  "x": 423,
+  "y": 34,
+  "w": 16,
+  "h": 16
+ },
+ "1:549": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 427.5,
+  "y": 39.92,
+  "w": 7.03,
+  "h": 4.16,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:550": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 471,
+  "y": 33.5,
+  "w": 63,
+  "h": 17,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:551": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 471,
+  "y": 33.5,
+  "w": 43,
+  "h": 17,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:552": {
+  "name": "Kolory",
+  "type": "TEXT",
+  "x": 471,
+  "y": 33.5,
+  "w": 43,
+  "h": 17,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Kolory",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 14,
+  "lineHeight": 16.8,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:553": {
+  "name": "angle-down",
+  "type": "FRAME",
+  "x": 518,
+  "y": 34,
+  "w": 16,
+  "h": 16
+ },
+ "1:554": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 522.5,
+  "y": 39.92,
+  "w": 7.03,
+  "h": 4.16,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:555": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 566,
+  "y": 33.5,
+  "w": 116,
+  "h": 17,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:556": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 566,
+  "y": 33.5,
+  "w": 96,
+  "h": 17,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:557": {
+  "name": "Pomieszczenia",
+  "type": "TEXT",
+  "x": 566,
+  "y": 33.5,
+  "w": 96,
+  "h": 17,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Pomieszczenia",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 14,
+  "lineHeight": 16.8,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:558": {
+  "name": "angle-down",
+  "type": "FRAME",
+  "x": 666,
+  "y": 34,
+  "w": 16,
+  "h": 16
+ },
+ "1:559": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 670.5,
+  "y": 39.92,
+  "w": 7.03,
+  "h": 4.16,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:560": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 714,
+  "y": 33.5,
+  "w": 56,
+  "h": 17,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:561": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 714,
+  "y": 33.5,
+  "w": 56,
+  "h": 17,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:562": {
+  "name": "Nowości",
+  "type": "TEXT",
+  "x": 714,
+  "y": 33.5,
+  "w": 56,
+  "h": 17,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Nowości",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 14,
+  "lineHeight": 16.8,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:563": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 802,
+  "y": 33.5,
+  "w": 73,
+  "h": 17,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:564": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 802,
+  "y": 33.5,
+  "w": 73,
+  "h": 17,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:565": {
+  "name": "Bestsellery",
+  "type": "TEXT",
+  "x": 802,
+  "y": 33.5,
+  "w": 73,
+  "h": 17,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Bestsellery",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 14,
+  "lineHeight": 16.8,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:566": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 907,
+  "y": 33.5,
+  "w": 63,
+  "h": 17,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:567": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 907,
+  "y": 33.5,
+  "w": 63,
+  "h": 17,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:568": {
+  "name": "Promocje",
+  "type": "TEXT",
+  "x": 907,
+  "y": 33.5,
+  "w": 63,
+  "h": 17,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Promocje",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 14,
+  "lineHeight": 16.8,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:569": {
+  "name": "Search",
+  "type": "FRAME",
+  "x": 1034,
+  "y": 16,
+  "w": 370,
+  "h": 52,
+  "stroke": "#e7e7e7",
+  "strokeWeight": 1,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   16,
+   24,
+   16,
+   24
+  ]
+ },
+ "1:570": {
+  "name": "Content",
+  "type": "FRAME",
+  "x": 1058,
+  "y": 32,
+  "w": 322,
+  "h": 20,
+  "layout": "HORIZONTAL",
+  "gap": 16,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:571": {
+  "name": "Czego szukasz?",
+  "type": "TEXT",
+  "x": 1058,
+  "y": 33.5,
+  "w": 286,
+  "h": 17,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Czego szukasz?",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 14,
+  "lineHeight": 16.8,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:572": {
+  "name": "search",
+  "type": "FRAME",
+  "x": 1360,
+  "y": 32,
+  "w": 20,
+  "h": 20
+ },
+ "1:573": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1361.65,
+  "y": 33.65,
+  "w": 16.68,
+  "h": 16.66,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:574": {
+  "name": "Ikony",
+  "type": "FRAME",
+  "x": 1468,
+  "y": 18,
+  "w": 292,
+  "h": 48,
+  "layout": "HORIZONTAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:575": {
+  "name": "Konfigurator",
+  "type": "FRAME",
+  "x": 1468,
+  "y": 21,
+  "w": 180,
+  "h": 42,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 9,
+  "padding": [
+   11,
+   16,
+   11,
+   16
+  ]
+ },
+ "1:576": {
+  "name": "cube",
+  "type": "FRAME",
+  "x": 1484,
+  "y": 32,
+  "w": 20,
+  "h": 20
+ },
+ "1:577": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1486.99,
+  "y": 33.66,
+  "w": 14.07,
+  "h": 16.63,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:578": {
+  "name": "Stwórz swoją lampę",
+  "type": "TEXT",
+  "x": 1513,
+  "y": 35,
+  "w": 119,
+  "h": 14,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Stwórz swoją lampę",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:579": {
+  "name": "Circle button",
+  "type": "FRAME",
+  "x": 1656,
+  "y": 18,
+  "w": 48,
+  "h": 48,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:580": {
+  "name": "user",
+  "type": "FRAME",
+  "x": 1668,
+  "y": 30,
+  "w": 24,
+  "h": 24
+ },
+ "1:581": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1670.06,
+  "y": 31.99,
+  "w": 19.9,
+  "h": 20.01,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:585": {
+  "name": "Basket navi icon",
+  "type": "FRAME",
+  "x": 1712,
+  "y": 18,
+  "w": 48,
+  "h": 48,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:586": {
+  "name": "Custom Icons",
+  "type": "FRAME",
+  "x": 1724,
+  "y": 30,
+  "w": 24,
+  "h": 24
+ },
+ "1:587": {
+  "name": "ikona_koszyk 1",
+  "type": "FRAME",
+  "x": 1724.75,
+  "y": 30,
+  "w": 22.5,
+  "h": 25.5
+ },
+ "1:588": {
+  "name": "Clip path group",
+  "type": "FRAME",
+  "x": 1724.75,
+  "y": 30,
+  "w": 22.41,
+  "h": 25.42
+ },
+ "1:589": {
+  "name": "clip0_241_2891",
+  "type": "FRAME",
+  "x": 1724.75,
+  "y": 30,
+  "w": 22.41,
+  "h": 25.42
+ },
+ "1:590": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1724.75,
+  "y": 30,
+  "w": 22.41,
+  "h": 25.42,
+  "fill": "#000000",
+  "fillAlpha": 1
+ },
+ "1:591": {
+  "name": "Group",
+  "type": "FRAME",
+  "x": 1724.75,
+  "y": 33.18,
+  "w": 22.42,
+  "h": 18.96
+ },
+ "1:592": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1724.75,
+  "y": 33.18,
+  "w": 22.42,
+  "h": 18.96,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:593": {
+  "name": "VP's",
+  "type": "FRAME",
+  "x": 0,
+  "y": 1080,
+  "w": 1920,
+  "h": 1424,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   86,
+   16,
+   86,
+   16
+  ]
+ },
+ "1:594": {
+  "name": "Content",
+  "type": "FRAME",
+  "x": 160,
+  "y": 1166,
+  "w": 1600,
+  "h": 1252,
+  "layout": "VERTICAL",
+  "gap": 64,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:595": {
+  "name": "TOP VP",
+  "type": "FRAME",
+  "x": 160,
+  "y": 1166,
+  "w": 1600,
+  "h": 136,
+  "layout": "HORIZONTAL",
+  "gap": 32,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:596": {
+  "name": "Value",
+  "type": "FRAME",
+  "x": 160,
+  "y": 1166,
+  "w": 294.4,
+  "h": 136,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ "1:597": {
+  "name": "enter",
+  "type": "FRAME",
+  "x": 176,
+  "y": 1182,
+  "w": 32,
+  "h": 32
+ },
+ "1:598": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 181.34,
+  "y": 1190,
+  "w": 21.33,
+  "h": 14.67,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:599": {
+  "name": "Copy",
+  "type": "FRAME",
+  "x": 176,
+  "y": 1238,
+  "w": 262.4,
+  "h": 48,
+  "layout": "VERTICAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:600": {
+  "name": "Zwroty nawet do 100 dni",
+  "type": "TEXT",
+  "x": 176,
+  "y": 1238,
+  "w": 262.4,
+  "h": 23,
+  "fill": "#101011",
+  "fillAlpha": 1,
+  "text": "Zwroty nawet do 100 dni",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 21,
+  "lineHeight": 23.1,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:601": {
+  "name": "szybkie i proste",
+  "type": "TEXT",
+  "x": 176,
+  "y": 1269,
+  "w": 262.4,
+  "h": 17,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "szybkie i proste",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 14,
+  "lineHeight": 16.8,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:602": {
+  "name": "Value",
+  "type": "FRAME",
+  "x": 486.4,
+  "y": 1166,
+  "w": 294.4,
+  "h": 136,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ "1:603": {
+  "name": "bookmark-full",
+  "type": "FRAME",
+  "x": 502.4,
+  "y": 1182,
+  "w": 32,
+  "h": 32
+ },
+ "1:604": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 509.07,
+  "y": 1184.67,
+  "w": 18.67,
+  "h": 26.67,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:605": {
+  "name": "Copy",
+  "type": "FRAME",
+  "x": 502.4,
+  "y": 1238,
+  "w": 262.4,
+  "h": 48,
+  "layout": "VERTICAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:606": {
+  "name": "5 lat gwarancji",
+  "type": "TEXT",
+  "x": 502.4,
+  "y": 1238,
+  "w": 262.4,
+  "h": 23,
+  "fill": "#101011",
+  "fillAlpha": 1,
+  "text": "5 lat gwarancji",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 21,
+  "lineHeight": 23.1,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:607": {
+  "name": "na wszystkie produkty",
+  "type": "TEXT",
+  "x": 502.4,
+  "y": 1269,
+  "w": 262.4,
+  "h": 17,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "na wszystkie produkty",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 14,
+  "lineHeight": 16.8,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:608": {
+  "name": "Value",
+  "type": "FRAME",
+  "x": 812.8,
+  "y": 1166,
+  "w": 294.4,
+  "h": 136,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ "1:609": {
+  "name": "truck",
+  "type": "FRAME",
+  "x": 828.8,
+  "y": 1182,
+  "w": 32,
+  "h": 32
+ },
+ "1:610": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 859.47,
+  "y": 1185.33,
+  "w": 29.33,
+  "h": 25.33,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:611": {
+  "name": "Copy",
+  "type": "FRAME",
+  "x": 828.8,
+  "y": 1238,
+  "w": 262.4,
+  "h": 48,
+  "layout": "VERTICAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:612": {
+  "name": "Darmowa dostawa",
+  "type": "TEXT",
+  "x": 828.8,
+  "y": 1238,
+  "w": 262.4,
+  "h": 23,
+  "fill": "#101011",
+  "fillAlpha": 1,
+  "text": "Darmowa dostawa",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 21,
+  "lineHeight": 23.1,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:613": {
+  "name": "już za 299 zł",
+  "type": "TEXT",
+  "x": 828.8,
+  "y": 1269,
+  "w": 262.4,
+  "h": 17,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "już za 299 zł",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 14,
+  "lineHeight": 16.8,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:614": {
+  "name": "Value",
+  "type": "FRAME",
+  "x": 1139.2,
+  "y": 1166,
+  "w": 294.4,
+  "h": 136,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ "1:615": {
+  "name": "Custom Icons",
+  "type": "FRAME",
+  "x": 1155.2,
+  "y": 1182,
+  "w": 32,
+  "h": 32
+ },
+ "1:616": {
+  "name": "Clip path group",
+  "type": "FRAME",
+  "x": 1158.37,
+  "y": 1183.33,
+  "w": 25.67,
+  "h": 29.33
+ },
+ "1:617": {
+  "name": "clip0_240_1886",
+  "type": "FRAME",
+  "x": 1158.37,
+  "y": 1183.33,
+  "w": 25.67,
+  "h": 29.33
+ },
+ "1:618": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1158.37,
+  "y": 1183.33,
+  "w": 25.67,
+  "h": 29.33,
+  "fill": "#000000",
+  "fillAlpha": 1
+ },
+ "1:619": {
+  "name": "Group",
+  "type": "FRAME",
+  "x": 1158.37,
+  "y": 1183.33,
+  "w": 25.67,
+  "h": 29.33
+ },
+ "1:620": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1158.37,
+  "y": 1183.33,
+  "w": 25.67,
+  "h": 29.33,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:621": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1166.91,
+  "y": 1193.21,
+  "w": 8.26,
+  "h": 9.97,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:622": {
+  "name": "Copy",
+  "type": "FRAME",
+  "x": 1155.2,
+  "y": 1238,
+  "w": 262.4,
+  "h": 48,
+  "layout": "VERTICAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:623": {
+  "name": "Polskie produkty",
+  "type": "TEXT",
+  "x": 1155.2,
+  "y": 1238,
+  "w": 262.4,
+  "h": 23,
+  "fill": "#101011",
+  "fillAlpha": 1,
+  "text": "Polskie produkty",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 21,
+  "lineHeight": 23.1,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:624": {
+  "name": "sprawdzona jakość",
+  "type": "TEXT",
+  "x": 1155.2,
+  "y": 1269,
+  "w": 262.4,
+  "h": 17,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "sprawdzona jakość",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 14,
+  "lineHeight": 16.8,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:625": {
+  "name": "Value",
+  "type": "FRAME",
+  "x": 1465.6,
+  "y": 1166,
+  "w": 294.4,
+  "h": 136,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   16,
+   16,
+   16,
+   16
+  ]
+ },
+ "1:626": {
+  "name": "trophy",
+  "type": "FRAME",
+  "x": 1481.6,
+  "y": 1182,
+  "w": 32,
+  "h": 32
+ },
+ "1:627": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1484.27,
+  "y": 1184.67,
+  "w": 26.67,
+  "h": 26.67,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:628": {
+  "name": "Copy",
+  "type": "FRAME",
+  "x": 1481.6,
+  "y": 1238,
+  "w": 262.4,
+  "h": 48,
+  "layout": "VERTICAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:629": {
+  "name": "Oficjalny sklep producenta",
+  "type": "TEXT",
+  "x": 1481.6,
+  "y": 1238,
+  "w": 262.4,
+  "h": 23,
+  "fill": "#101011",
+  "fillAlpha": 1,
+  "text": "Oficjalny sklep producenta",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 21,
+  "lineHeight": 23.1,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:630": {
+  "name": "gwarancja satysfakcji",
+  "type": "TEXT",
+  "x": 1481.6,
+  "y": 1269,
+  "w": 262.4,
+  "h": 17,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "gwarancja satysfakcji",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 14,
+  "lineHeight": 16.8,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:631": {
+  "name": "Grid",
+  "type": "FRAME",
+  "x": 160,
+  "y": 1366,
+  "w": 1600,
+  "h": 1052,
+  "layout": "VERTICAL",
+  "gap": 16,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:632": {
+  "name": "1 row",
+  "type": "FRAME",
+  "x": 160,
+  "y": 1366,
+  "w": 1600,
+  "h": 518,
+  "layout": "HORIZONTAL",
+  "gap": 16,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:633": {
+  "name": "THORO",
+  "type": "FRAME",
+  "x": 160,
+  "y": 1366,
+  "w": 648,
+  "h": 518,
+  "radius": 24,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:634": {
+  "name": "Text",
+  "type": "FRAME",
+  "x": 160,
+  "y": 1643,
+  "w": 648,
+  "h": 241,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   48,
+   48,
+   48,
+   48
+  ]
+ },
+ "1:635": {
+  "name": "Title",
+  "type": "FRAME",
+  "x": 208,
+  "y": 1691,
+  "w": 552,
+  "h": 70,
+  "layout": "VERTICAL",
+  "gap": 12,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:636": {
+  "name": "Marka THORO",
+  "type": "TEXT",
+  "x": 208,
+  "y": 1691,
+  "w": 552,
+  "h": 23,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Marka THORO",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 21,
+  "lineHeight": 23.1,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:637": {
+  "name": "Poznaj lampy premium",
+  "type": "TEXT",
+  "x": 208,
+  "y": 1726,
+  "w": 552,
+  "h": 35,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Poznaj lampy premium",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 32,
+  "lineHeight": 35.2,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:638": {
+  "name": "Button",
+  "type": "FRAME",
+  "x": 208,
+  "y": 1785,
+  "w": 218,
+  "h": 51,
+  "fill": "#101011",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   16,
+   24,
+   16,
+   24
+  ]
+ },
+ "1:639": {
+  "name": "Odwiedź sklep THORO",
+  "type": "TEXT",
+  "x": 232,
+  "y": 1801,
+  "w": 170,
+  "h": 19,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Odwiedź sklep THORO",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 16,
+  "lineHeight": 19.2,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "CENTER"
+ },
+ "1:640": {
+  "name": "Konfigurator",
+  "type": "FRAME",
+  "x": 824,
+  "y": 1366,
+  "w": 936,
+  "h": 518,
+  "fill": "#72a3f3",
+  "fillAlpha": 1,
+  "radius": 24,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:641": {
+  "name": "Phone",
+  "type": "FRAME",
+  "x": 1237,
+  "y": 1376,
+  "w": 488,
+  "h": 464
+ },
+ "1:642": {
+  "name": "Mockup",
+  "type": "FRAME",
+  "x": 1160,
+  "y": 1346,
+  "w": 700.91,
+  "h": 524.7
+ },
+ "1:643": {
+  "name": "Cricle",
+  "type": "FRAME",
+  "x": 1270.62,
+  "y": 1478.16,
+  "w": 202.64,
+  "h": 202.64
+ },
+ "1:644": {
+  "name": "Ellipse 20",
+  "type": "ELLIPSE",
+  "x": 1270.62,
+  "y": 1478.16,
+  "w": 202.64,
+  "h": 202.64,
+  "fill": "#c7dcff",
+  "fillAlpha": 1
+ },
+ "1:645": {
+  "name": "Colors",
+  "type": "FRAME",
+  "x": 1272.2,
+  "y": 1482.91,
+  "w": 199.57,
+  "h": 194.57
+ },
+ "1:646": {
+  "name": "Color",
+  "type": "FRAME",
+  "x": 1346.66,
+  "y": 1482.91,
+  "w": 50.66,
+  "h": 50.66,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6.46875,
+   6.46875,
+   6.46875,
+   6.46875
+  ]
+ },
+ "1:647": {
+  "name": "Fill",
+  "type": "FRAME",
+  "x": 1353.13,
+  "y": 1489.37,
+  "w": 37.72,
+  "h": 37.72,
+  "fill": "#f5f5dc",
+  "fillAlpha": 1,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:648": {
+  "name": "Color",
+  "type": "FRAME",
+  "x": 1431.69,
+  "y": 1499.46,
+  "w": 50.66,
+  "h": 50.66,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6.468749523162842,
+   6.468749523162842,
+   6.468749523162842,
+   6.468749523162842
+  ]
+ },
+ "1:649": {
+  "name": "Fill",
+  "type": "FRAME",
+  "x": 1438.16,
+  "y": 1505.93,
+  "w": 37.72,
+  "h": 37.72,
+  "fill": "#56663e",
+  "fillAlpha": 1,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:650": {
+  "name": "Color",
+  "type": "FRAME",
+  "x": 1471.77,
+  "y": 1576.27,
+  "w": 50.66,
+  "h": 50.66,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6.468750953674316,
+   6.468750953674316,
+   6.468750953674316,
+   6.468750953674316
+  ]
+ },
+ "1:651": {
+  "name": "Fill",
+  "type": "FRAME",
+  "x": 1478.24,
+  "y": 1582.74,
+  "w": 37.72,
+  "h": 37.72,
+  "fill": "#3f4f8b",
+  "fillAlpha": 1,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:652": {
+  "name": "Color",
+  "type": "FRAME",
+  "x": 1436.71,
+  "y": 1655.49,
+  "w": 50.66,
+  "h": 50.66,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6.46875,
+   6.46875,
+   6.46875,
+   6.46875
+  ]
+ },
+ "1:653": {
+  "name": "Fill",
+  "type": "FRAME",
+  "x": 1443.18,
+  "y": 1661.96,
+  "w": 37.72,
+  "h": 37.72,
+  "fill": "#beada3",
+  "fillAlpha": 1,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:654": {
+  "name": "Color",
+  "type": "FRAME",
+  "x": 1352.91,
+  "y": 1677.47,
+  "w": 50.66,
+  "h": 50.66,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6.46875,
+   6.46875,
+   6.46875,
+   6.46875
+  ]
+ },
+ "1:655": {
+  "name": "Fill",
+  "type": "FRAME",
+  "x": 1359.38,
+  "y": 1683.94,
+  "w": 37.72,
+  "h": 37.72,
+  "fill": "#708238",
+  "fillAlpha": 1,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:656": {
+  "name": "Color",
+  "type": "FRAME",
+  "x": 1283.48,
+  "y": 1625.66,
+  "w": 50.66,
+  "h": 50.66,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6.468750953674316,
+   6.468750953674316,
+   6.468750953674316,
+   6.468750953674316
+  ]
+ },
+ "1:657": {
+  "name": "Fill",
+  "type": "FRAME",
+  "x": 1289.94,
+  "y": 1632.13,
+  "w": 37.72,
+  "h": 37.72,
+  "fill": "#837060",
+  "fillAlpha": 1,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:658": {
+  "name": "Color",
+  "type": "FRAME",
+  "x": 1280.69,
+  "y": 1539.07,
+  "w": 50.66,
+  "h": 50.66,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6.468749523162842,
+   6.468749523162842,
+   6.468749523162842,
+   6.468749523162842
+  ]
+ },
+ "1:659": {
+  "name": "Fill",
+  "type": "FRAME",
+  "x": 1287.16,
+  "y": 1545.54,
+  "w": 37.72,
+  "h": 37.72,
+  "fill": "#0e2a94",
+  "fillAlpha": 1,
+  "radius": 161.72,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:660": {
+  "name": "Rectangle 1",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 1232.44,
+  "y": 1594.96,
+  "w": 327.94,
+  "h": 134.11
+ },
+ "1:661": {
+  "name": "MacBook Air (15 inch)",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 1160,
+  "y": 1346,
+  "w": 700.91,
+  "h": 524.7
+ },
+ "1:662": {
+  "name": "Rectangle 2",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 1261,
+  "y": 1681,
+  "w": 464,
+  "h": 159
+ },
+ "1:663": {
+  "name": "Text",
+  "type": "FRAME",
+  "x": 824,
+  "y": 1608,
+  "w": 936,
+  "h": 276,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   48,
+   48,
+   48,
+   48
+  ]
+ },
+ "1:664": {
+  "name": "Title",
+  "type": "FRAME",
+  "x": 872,
+  "y": 1656,
+  "w": 840,
+  "h": 105,
+  "layout": "VERTICAL",
+  "gap": 12,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:665": {
+  "name": "Konfigurator 3D",
+  "type": "TEXT",
+  "x": 872,
+  "y": 1656,
+  "w": 840,
+  "h": 23,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Konfigurator 3D",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 21,
+  "lineHeight": 23.1,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:666": {
+  "name": "Wybierz projekt i dostosuj go do swojego wnętrza",
+  "type": "TEXT",
+  "x": 872,
+  "y": 1691,
+  "w": 840,
+  "h": 70,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Wybierz projekt i dostosuj\ngo do swojego wnętrza\r",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 32,
+  "lineHeight": 35.2,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:667": {
+  "name": "Button",
+  "type": "FRAME",
+  "x": 872,
+  "y": 1785,
+  "w": 193,
+  "h": 51,
+  "fill": "#101011",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   16,
+   24,
+   16,
+   24
+  ]
+ },
+ "1:668": {
+  "name": "Stwórz swój projekt",
+  "type": "TEXT",
+  "x": 896,
+  "y": 1801,
+  "w": 145,
+  "h": 19,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Stwórz swój projekt",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 16,
+  "lineHeight": 19.2,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "CENTER"
+ },
+ "1:669": {
+  "name": "2 row",
+  "type": "FRAME",
+  "x": 160,
+  "y": 1900,
+  "w": 1600,
+  "h": 518,
+  "layout": "HORIZONTAL",
+  "gap": 16,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:670": {
+  "name": "Katalog",
+  "type": "FRAME",
+  "x": 160,
+  "y": 1900,
+  "w": 936,
+  "h": 518,
+  "fill": "#fdf8eb",
+  "fillAlpha": 1,
+  "radius": 24,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:671": {
+  "name": "Phone",
+  "type": "FRAME",
+  "x": 584,
+  "y": 1954,
+  "w": 488,
+  "h": 464
+ },
+ "1:672": {
+  "name": "iPad Pro",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 476,
+  "y": 1906,
+  "w": 727.57,
+  "h": 545.17
+ },
+ "1:673": {
+  "name": "Rectangle 2",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 608,
+  "y": 2078,
+  "w": 464,
+  "h": 340
+ },
+ "1:674": {
+  "name": "Text",
+  "type": "FRAME",
+  "x": 160,
+  "y": 2177,
+  "w": 936,
+  "h": 241,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   48,
+   48,
+   48,
+   48
+  ]
+ },
+ "1:675": {
+  "name": "Title",
+  "type": "FRAME",
+  "x": 208,
+  "y": 2225,
+  "w": 840,
+  "h": 70,
+  "layout": "VERTICAL",
+  "gap": 12,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:676": {
+  "name": "Katalog",
+  "type": "TEXT",
+  "x": 208,
+  "y": 2225,
+  "w": 840,
+  "h": 23,
+  "fill": "#101011",
+  "fillAlpha": 1,
+  "text": "Katalog",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 21,
+  "lineHeight": 23.1,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:677": {
+  "name": "Odkryj najnowszy katalog",
+  "type": "TEXT",
+  "x": 208,
+  "y": 2260,
+  "w": 840,
+  "h": 35,
+  "fill": "#101011",
+  "fillAlpha": 1,
+  "text": "Odkryj najnowszy katalog",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 32,
+  "lineHeight": 35.2,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:678": {
+  "name": "Button",
+  "type": "FRAME",
+  "x": 208,
+  "y": 2319,
+  "w": 171,
+  "h": 51,
+  "fill": "#101011",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   16,
+   24,
+   16,
+   24
+  ]
+ },
+ "1:679": {
+  "name": "Sprawdź katalog",
+  "type": "TEXT",
+  "x": 232,
+  "y": 2335,
+  "w": 123,
+  "h": 19,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Sprawdź katalog",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 16,
+  "lineHeight": 19.2,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "CENTER"
+ },
+ "1:680": {
+  "name": "SOLLUX SMART",
+  "type": "FRAME",
+  "x": 1112,
+  "y": 1900,
+  "w": 648,
+  "h": 518,
+  "fill": "#e8e4df",
+  "fillAlpha": 1,
+  "radius": 24,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:681": {
+  "name": "Phone",
+  "type": "FRAME",
+  "x": 1191,
+  "y": 1972,
+  "w": 230,
+  "h": 231
+ },
+ "1:682": {
+  "name": "Mockup",
+  "type": "FRAME",
+  "x": 1421,
+  "y": 1978,
+  "w": 223,
+  "h": 283.07
+ },
+ "1:683": {
+  "name": "iPhone-16",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 1421,
+  "y": 1978,
+  "w": 223,
+  "h": 283.07
+ },
+ "1:684": {
+  "name": "Mockup",
+  "type": "FRAME",
+  "x": 1426.72,
+  "y": 1982.61,
+  "w": 205.93,
+  "h": 264.39
+ },
+ "1:685": {
+  "name": "Mask",
+  "type": "VECTOR",
+  "x": 1426.72,
+  "y": 1982.61,
+  "w": 205.93,
+  "h": 264.39,
+  "fill": "#000000",
+  "fillAlpha": 1
+ },
+ "1:686": {
+  "name": "Mask group",
+  "type": "FRAME",
+  "x": 1426.72,
+  "y": 1982.61,
+  "w": 205.93,
+  "h": 264.39
+ },
+ "1:687": {
+  "name": "Group",
+  "type": "FRAME",
+  "x": 1426.72,
+  "y": 1982.61,
+  "w": 205.93,
+  "h": 264.39
+ },
+ "1:688": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1426.72,
+  "y": 1982.61,
+  "w": 205.93,
+  "h": 264.39,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:689": {
+  "name": "Change-This",
+  "type": "VECTOR",
+  "x": 1421.31,
+  "y": 1981.5,
+  "w": 216.43,
+  "h": 267.33
+ },
+ "1:690": {
+  "name": "Rectangle 2",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 1191,
+  "y": 2064,
+  "w": 230,
+  "h": 139
+ },
+ "1:691": {
+  "name": "Phone",
+  "type": "FRAME",
+  "x": 1332,
+  "y": 1997,
+  "w": 419,
+  "h": 421
+ },
+ "1:692": {
+  "name": "Mockup",
+  "type": "FRAME",
+  "x": 1361,
+  "y": 2035,
+  "w": 372.1,
+  "h": 472.33
+ },
+ "1:693": {
+  "name": "iPhone-16",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 1361,
+  "y": 2035,
+  "w": 372.1,
+  "h": 472.33
+ },
+ "1:694": {
+  "name": "Mockup",
+  "type": "FRAME",
+  "x": 1370.55,
+  "y": 2042.7,
+  "w": 343.61,
+  "h": 441.16
+ },
+ "1:695": {
+  "name": "Mask",
+  "type": "VECTOR",
+  "x": 1370.55,
+  "y": 2042.7,
+  "w": 343.61,
+  "h": 441.16,
+  "fill": "#000000",
+  "fillAlpha": 1
+ },
+ "1:696": {
+  "name": "Mask group",
+  "type": "FRAME",
+  "x": 1370.55,
+  "y": 2042.7,
+  "w": 343.61,
+  "h": 441.16
+ },
+ "1:697": {
+  "name": "Group",
+  "type": "FRAME",
+  "x": 1370.55,
+  "y": 2042.7,
+  "w": 343.61,
+  "h": 441.16
+ },
+ "1:698": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1370.55,
+  "y": 2042.7,
+  "w": 343.61,
+  "h": 441.16,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:699": {
+  "name": "Change-This",
+  "type": "VECTOR",
+  "x": 1361.52,
+  "y": 2040.85,
+  "w": 361.13,
+  "h": 446.08
+ },
+ "1:700": {
+  "name": "Rectangle 2",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 1347,
+  "y": 2093,
+  "w": 386,
+  "h": 325
+ },
+ "1:701": {
+  "name": "Text",
+  "type": "FRAME",
+  "x": 1112,
+  "y": 2177,
+  "w": 648,
+  "h": 241,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   48,
+   48,
+   48,
+   48
+  ]
+ },
+ "1:702": {
+  "name": "Title",
+  "type": "FRAME",
+  "x": 1160,
+  "y": 2225,
+  "w": 552,
+  "h": 70,
+  "layout": "VERTICAL",
+  "gap": 12,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:703": {
+  "name": "SOLLUX SMART",
+  "type": "TEXT",
+  "x": 1160,
+  "y": 2225,
+  "w": 552,
+  "h": 23,
+  "fill": "#101011",
+  "fillAlpha": 1,
+  "text": "SOLLUX SMART",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 21,
+  "lineHeight": 23.1,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:704": {
+  "name": "Przymierz lampę w aplikacji",
+  "type": "TEXT",
+  "x": 1160,
+  "y": 2260,
+  "w": 552,
+  "h": 35,
+  "fill": "#101011",
+  "fillAlpha": 1,
+  "text": "Przymierz lampę w aplikacji",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 32,
+  "lineHeight": 35.2,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:705": {
+  "name": "Button",
+  "type": "FRAME",
+  "x": 1160,
+  "y": 2319,
+  "w": 251,
+  "h": 51,
+  "fill": "#101011",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   16,
+   24,
+   16,
+   24
+  ]
+ },
+ "1:706": {
+  "name": "Pobierz aplikacje na telefon",
+  "type": "TEXT",
+  "x": 1184,
+  "y": 2335,
+  "w": 203,
+  "h": 19,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "text": "Pobierz aplikacje na telefon",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 16,
+  "lineHeight": 19.2,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "CENTER"
+ },
+ "1:707": {
+  "name": "screen",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 0,
+  "y": 2504,
+  "w": 1920,
+  "h": 835
+ },
+ "1:708": {
+  "name": "Footer",
+  "type": "FRAME",
+  "x": 0,
+  "y": 3339,
+  "w": 1920,
+  "h": 709,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:709": {
+  "name": "Top",
+  "type": "FRAME",
+  "x": 0,
+  "y": 3339,
+  "w": 1920,
+  "h": 380,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "layout": "VERTICAL",
+  "gap": 10,
+  "padding": [
+   96,
+   16,
+   64,
+   16
+  ]
+ },
+ "1:710": {
+  "name": "Columns",
+  "type": "FRAME",
+  "x": 160,
+  "y": 3435,
+  "w": 1600,
+  "h": 220,
+  "layout": "HORIZONTAL",
+  "gap": 64,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:711": {
+  "name": "Logo",
+  "type": "FRAME",
+  "x": 160,
+  "y": 3435,
+  "w": 198,
+  "h": 100,
+  "layout": "VERTICAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:712": {
+  "name": "LOGO_sollux_standard 3",
+  "type": "FRAME",
+  "x": 179,
+  "y": 3435,
+  "w": 160,
+  "h": 44
+ },
+ "1:713": {
+  "name": "Union svg",
+  "type": "BOOLEAN_OPERATION",
+  "x": 191,
+  "y": 3446.72,
+  "w": 135.84,
+  "h": 20.17,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:714": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 191,
+  "y": 3446.74,
+  "w": 20.3,
+  "h": 20.14,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:715": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 214.34,
+  "y": 3446.74,
+  "w": 20.29,
+  "h": 20.14,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:716": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 237.67,
+  "y": 3446.74,
+  "w": 18.66,
+  "h": 20.14,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:717": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 259.36,
+  "y": 3446.74,
+  "w": 18.66,
+  "h": 20.14,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:718": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 281.06,
+  "y": 3446.72,
+  "w": 20.32,
+  "h": 20.17,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:719": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 304.42,
+  "y": 3446.72,
+  "w": 22.43,
+  "h": 20.16,
+  "fill": "#101011",
+  "fillAlpha": 1
+ },
+ "1:720": {
+  "name": "Social media icons",
+  "type": "FRAME",
+  "x": 160,
+  "y": 3487,
+  "w": 198,
+  "h": 48,
+  "layout": "HORIZONTAL",
+  "gap": 2,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:721": {
+  "name": "Circle button",
+  "type": "FRAME",
+  "x": 160,
+  "y": 3487,
+  "w": 48,
+  "h": 48,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:722": {
+  "name": "facebook",
+  "type": "FRAME",
+  "x": 172,
+  "y": 3499,
+  "w": 24,
+  "h": 24
+ },
+ "1:723": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 174,
+  "y": 3501,
+  "w": 20,
+  "h": 20,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1
+ },
+ "1:724": {
+  "name": "Circle button",
+  "type": "FRAME",
+  "x": 210,
+  "y": 3487,
+  "w": 48,
+  "h": 48,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:725": {
+  "name": "instagram",
+  "type": "FRAME",
+  "x": 222,
+  "y": 3499,
+  "w": 24,
+  "h": 24
+ },
+ "1:726": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 224,
+  "y": 3501,
+  "w": 20,
+  "h": 20,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1
+ },
+ "1:727": {
+  "name": "Circle button",
+  "type": "FRAME",
+  "x": 260,
+  "y": 3487,
+  "w": 48,
+  "h": 48,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:728": {
+  "name": "Tiktok",
+  "type": "FRAME",
+  "x": 272,
+  "y": 3499,
+  "w": 24,
+  "h": 24
+ },
+ "1:729": {
+  "name": "Clip path group",
+  "type": "FRAME",
+  "x": 277,
+  "y": 3503,
+  "w": 14,
+  "h": 16
+ },
+ "1:730": {
+  "name": "clip0_222_280",
+  "type": "FRAME",
+  "x": 277,
+  "y": 3503,
+  "w": 14,
+  "h": 16
+ },
+ "1:731": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 277,
+  "y": 3503,
+  "w": 14,
+  "h": 16,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1
+ },
+ "1:732": {
+  "name": "Group",
+  "type": "FRAME",
+  "x": 277,
+  "y": 3503,
+  "w": 14,
+  "h": 16
+ },
+ "1:733": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 277,
+  "y": 3503,
+  "w": 14,
+  "h": 16,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1
+ },
+ "1:734": {
+  "name": "Circle button",
+  "type": "FRAME",
+  "x": 310,
+  "y": 3487,
+  "w": 48,
+  "h": 48,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "HORIZONTAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:735": {
+  "name": "youtube",
+  "type": "FRAME",
+  "x": 322,
+  "y": 3499,
+  "w": 24,
+  "h": 24
+ },
+ "1:736": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 322.99,
+  "y": 3503.26,
+  "w": 22.01,
+  "h": 15.47,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1
+ },
+ "1:737": {
+  "name": "Links",
+  "type": "FRAME",
+  "x": 701,
+  "y": 3435,
+  "w": 1059,
+  "h": 220,
+  "layout": "HORIZONTAL",
+  "gap": 96,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:738": {
+  "name": "Column",
+  "type": "FRAME",
+  "x": 701,
+  "y": 3435,
+  "w": 165,
+  "h": 164,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:739": {
+  "name": "Moje zamówienia",
+  "type": "TEXT",
+  "x": 701,
+  "y": 3435,
+  "w": 165,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Moje zamówienia",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:740": {
+  "name": "Links",
+  "type": "FRAME",
+  "x": 701,
+  "y": 3473,
+  "w": 165,
+  "h": 126,
+  "layout": "VERTICAL",
+  "gap": 14,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:741": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 701,
+  "y": 3473,
+  "w": 108,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:742": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 701,
+  "y": 3473,
+  "w": 108,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:743": {
+  "name": "Status zamówienia",
+  "type": "TEXT",
+  "x": 701,
+  "y": 3473,
+  "w": 108,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Status zamówienia",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:744": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 701,
+  "y": 3501,
+  "w": 111,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:745": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 701,
+  "y": 3501,
+  "w": 111,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:746": {
+  "name": "Śledzenie przesyłki",
+  "type": "TEXT",
+  "x": 701,
+  "y": 3501,
+  "w": 111,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Śledzenie przesyłki",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:747": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 701,
+  "y": 3529,
+  "w": 165,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:748": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 701,
+  "y": 3529,
+  "w": 165,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:749": {
+  "name": "Chcę zareklamować produkt",
+  "type": "TEXT",
+  "x": 701,
+  "y": 3529,
+  "w": 165,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Chcę zareklamować produkt",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:750": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 701,
+  "y": 3557,
+  "w": 130,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:751": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 701,
+  "y": 3557,
+  "w": 130,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:752": {
+  "name": "Informacje o wymianie",
+  "type": "TEXT",
+  "x": 701,
+  "y": 3557,
+  "w": 130,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Informacje o wymianie",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:753": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 701,
+  "y": 3585,
+  "w": 46,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:754": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 701,
+  "y": 3585,
+  "w": 46,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:755": {
+  "name": "Kontakt",
+  "type": "TEXT",
+  "x": 701,
+  "y": 3585,
+  "w": 46,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Kontakt",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:756": {
+  "name": "Column",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3435,
+  "w": 170,
+  "h": 192,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:757": {
+  "name": "Moje konto",
+  "type": "TEXT",
+  "x": 962,
+  "y": 3435,
+  "w": 170,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Moje konto",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:758": {
+  "name": "Links",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3473,
+  "w": 170,
+  "h": 154,
+  "layout": "VERTICAL",
+  "gap": 14,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:759": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3473,
+  "w": 81,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:760": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3473,
+  "w": 81,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:761": {
+  "name": "Zarejestruj się",
+  "type": "TEXT",
+  "x": 962,
+  "y": 3473,
+  "w": 81,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Zarejestruj się",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:762": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3501,
+  "w": 41,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:763": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3501,
+  "w": 41,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:764": {
+  "name": "Koszyk",
+  "type": "TEXT",
+  "x": 962,
+  "y": 3501,
+  "w": 41,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Koszyk",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:765": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3529,
+  "w": 90,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:766": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3529,
+  "w": 90,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:767": {
+  "name": "Listy zakupowe",
+  "type": "TEXT",
+  "x": 962,
+  "y": 3529,
+  "w": 90,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Listy zakupowe",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:768": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3557,
+  "w": 170,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:769": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3557,
+  "w": 170,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:770": {
+  "name": "Lista zakupionych produktów",
+  "type": "TEXT",
+  "x": 962,
+  "y": 3557,
+  "w": 170,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Lista zakupionych produktów",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:771": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3585,
+  "w": 102,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:772": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3585,
+  "w": 102,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:773": {
+  "name": "Historia transakcji",
+  "type": "TEXT",
+  "x": 962,
+  "y": 3585,
+  "w": 102,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Historia transakcji",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:774": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3613,
+  "w": 70,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:775": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 962,
+  "y": 3613,
+  "w": 70,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:776": {
+  "name": "Moje rabaty",
+  "type": "TEXT",
+  "x": 962,
+  "y": 3613,
+  "w": 70,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Moje rabaty",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:777": {
+  "name": "Column",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3435,
+  "w": 164,
+  "h": 192,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:778": {
+  "name": "Regulaminy",
+  "type": "TEXT",
+  "x": 1228,
+  "y": 3435,
+  "w": 164,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Regulaminy",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:779": {
+  "name": "Links",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3473,
+  "w": 164,
+  "h": 154,
+  "layout": "VERTICAL",
+  "gap": 14,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:780": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3473,
+  "w": 96,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:781": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3473,
+  "w": 96,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:782": {
+  "name": "Sposoby wysyłki",
+  "type": "TEXT",
+  "x": 1228,
+  "y": 3473,
+  "w": 96,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Sposoby wysyłki",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:783": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3501,
+  "w": 108,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:784": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3501,
+  "w": 108,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:785": {
+  "name": "Sposoby płatności",
+  "type": "TEXT",
+  "x": 1228,
+  "y": 3501,
+  "w": 108,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Sposoby płatności",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:786": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3529,
+  "w": 102,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:787": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3529,
+  "w": 102,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:788": {
+  "name": "Regulamin sklepu",
+  "type": "TEXT",
+  "x": 1228,
+  "y": 3529,
+  "w": 102,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Regulamin sklepu",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:789": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3557,
+  "w": 120,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:790": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3557,
+  "w": 120,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:791": {
+  "name": "Polityka prywatności",
+  "type": "TEXT",
+  "x": 1228,
+  "y": 3557,
+  "w": 120,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Polityka prywatności",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:792": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3585,
+  "w": 143,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:793": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3585,
+  "w": 143,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:794": {
+  "name": "Polityka bezpieczeństwa",
+  "type": "TEXT",
+  "x": 1228,
+  "y": 3585,
+  "w": 143,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Polityka bezpieczeństwa",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:795": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3613,
+  "w": 164,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:796": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1228,
+  "y": 3613,
+  "w": 164,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:797": {
+  "name": "Zmień ustawienia ciasteczek",
+  "type": "TEXT",
+  "x": 1228,
+  "y": 3613,
+  "w": 164,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Zmień ustawienia ciasteczek",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:798": {
+  "name": "Column",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3435,
+  "w": 94,
+  "h": 220,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:799": {
+  "name": "Informacje",
+  "type": "TEXT",
+  "x": 1488,
+  "y": 3435,
+  "w": 94,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Informacje",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:800": {
+  "name": "Links",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3473,
+  "w": 94,
+  "h": 182,
+  "layout": "VERTICAL",
+  "gap": 14,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:801": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3473,
+  "w": 34,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:802": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3473,
+  "w": 34,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:803": {
+  "name": "O nas",
+  "type": "TEXT",
+  "x": 1488,
+  "y": 3473,
+  "w": 34,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "O nas",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:804": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3501,
+  "w": 26,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:805": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3501,
+  "w": 26,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:806": {
+  "name": "FAQ",
+  "type": "TEXT",
+  "x": 1488,
+  "y": 3501,
+  "w": 26,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "FAQ",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:807": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3529,
+  "w": 68,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:808": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3529,
+  "w": 68,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:809": {
+  "name": "Kurs światła",
+  "type": "TEXT",
+  "x": 1488,
+  "y": 3529,
+  "w": 68,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Kurs światła",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:810": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3557,
+  "w": 55,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:811": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3557,
+  "w": 55,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:812": {
+  "name": "Inspiracje",
+  "type": "TEXT",
+  "x": 1488,
+  "y": 3557,
+  "w": 55,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Inspiracje",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:813": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3585,
+  "w": 91,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:814": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3585,
+  "w": 91,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:815": {
+  "name": "Marka premium",
+  "type": "TEXT",
+  "x": 1488,
+  "y": 3585,
+  "w": 91,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Marka premium",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:816": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3613,
+  "w": 61,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:817": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3613,
+  "w": 61,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:818": {
+  "name": "Gwarancja",
+  "type": "TEXT",
+  "x": 1488,
+  "y": 3613,
+  "w": 61,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Gwarancja",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:819": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3641,
+  "w": 94,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:820": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1488,
+  "y": 3641,
+  "w": 94,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:821": {
+  "name": "Konfigurator 3D",
+  "type": "TEXT",
+  "x": 1488,
+  "y": 3641,
+  "w": 94,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Konfigurator 3D",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:822": {
+  "name": "Column",
+  "type": "FRAME",
+  "x": 1678,
+  "y": 3435,
+  "w": 82,
+  "h": 108,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:823": {
+  "name": "Wpsółpraca",
+  "type": "TEXT",
+  "x": 1678,
+  "y": 3435,
+  "w": 82,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Wpsółpraca",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:824": {
+  "name": "Links",
+  "type": "FRAME",
+  "x": 1678,
+  "y": 3473,
+  "w": 82,
+  "h": 70,
+  "layout": "VERTICAL",
+  "gap": 14,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:825": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1678,
+  "y": 3473,
+  "w": 82,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:826": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1678,
+  "y": 3473,
+  "w": 82,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:827": {
+  "name": "Dla Architekta",
+  "type": "TEXT",
+  "x": 1678,
+  "y": 3473,
+  "w": 82,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Dla Architekta",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:828": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1678,
+  "y": 3501,
+  "w": 65,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:829": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1678,
+  "y": 3501,
+  "w": 65,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:830": {
+  "name": "Modele 3D",
+  "type": "TEXT",
+  "x": 1678,
+  "y": 3501,
+  "w": 65,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Modele 3D",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:831": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 1678,
+  "y": 3529,
+  "w": 70,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:832": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 1678,
+  "y": 3529,
+  "w": 70,
+  "h": 14,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:833": {
+  "name": "Dystrybucja",
+  "type": "TEXT",
+  "x": 1678,
+  "y": 3529,
+  "w": 70,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Dystrybucja",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:834": {
+  "name": "Bottom",
+  "type": "FRAME",
+  "x": 0,
+  "y": 3719,
+  "w": 1920,
+  "h": 208,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "layout": "VERTICAL",
+  "gap": 10,
+  "padding": [
+   0,
+   16,
+   16,
+   16
+  ]
+ },
+ "1:835": {
+  "name": "Content",
+  "type": "FRAME",
+  "x": 160,
+  "y": 3719,
+  "w": 1600,
+  "h": 192,
+  "stroke": "#e7e7e7",
+  "strokeWeight": 1,
+  "layout": "HORIZONTAL",
+  "gap": 32,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:836": {
+  "name": "Płatności",
+  "type": "FRAME",
+  "x": 160,
+  "y": 3719,
+  "w": 512,
+  "h": 192,
+  "stroke": "#e7e7e7",
+  "strokeWeight": 1,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   32,
+   32,
+   32,
+   0
+  ]
+ },
+ "1:837": {
+  "name": "Płatności i dostawy",
+  "type": "TEXT",
+  "x": 160,
+  "y": 3751,
+  "w": 480,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Płatności i dostawy",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:838": {
+  "name": "Grid",
+  "type": "FRAME",
+  "x": 160,
+  "y": 3789,
+  "w": 317,
+  "h": 80,
+  "layout": "HORIZONTAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:839": {
+  "name": "Payment+Delivery",
+  "type": "FRAME",
+  "x": 160,
+  "y": 3789,
+  "w": 57,
+  "h": 36,
+  "radius": 4,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6,
+   7,
+   6,
+   7
+  ]
+ },
+ "1:840": {
+  "name": "Placeholder logo",
+  "type": "FRAME",
+  "x": 167,
+  "y": 3795,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:841": {
+  "name": "Płatności+Dostawcy",
+  "type": "FRAME",
+  "x": 167,
+  "y": 3795,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:842": {
+  "name": "Payment+Delivery",
+  "type": "FRAME",
+  "x": 225,
+  "y": 3789,
+  "w": 57,
+  "h": 36,
+  "radius": 4,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6,
+   7,
+   6,
+   7
+  ]
+ },
+ "1:843": {
+  "name": "Placeholder logo",
+  "type": "FRAME",
+  "x": 232,
+  "y": 3795,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:844": {
+  "name": "Płatności+Dostawcy",
+  "type": "FRAME",
+  "x": 232,
+  "y": 3795,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:845": {
+  "name": "Payment+Delivery",
+  "type": "FRAME",
+  "x": 290,
+  "y": 3789,
+  "w": 57,
+  "h": 36,
+  "radius": 4,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6,
+   7,
+   6,
+   7
+  ]
+ },
+ "1:846": {
+  "name": "Placeholder logo",
+  "type": "FRAME",
+  "x": 297,
+  "y": 3795,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:847": {
+  "name": "Płatności+Dostawcy",
+  "type": "FRAME",
+  "x": 297,
+  "y": 3795,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:848": {
+  "name": "Payment+Delivery",
+  "type": "FRAME",
+  "x": 355,
+  "y": 3789,
+  "w": 57,
+  "h": 36,
+  "radius": 4,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6,
+   7,
+   6,
+   7
+  ]
+ },
+ "1:849": {
+  "name": "Placeholder logo",
+  "type": "FRAME",
+  "x": 362,
+  "y": 3795,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:850": {
+  "name": "Płatności+Dostawcy",
+  "type": "FRAME",
+  "x": 362,
+  "y": 3795,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:851": {
+  "name": "Payment+Delivery",
+  "type": "FRAME",
+  "x": 420,
+  "y": 3789,
+  "w": 57,
+  "h": 36,
+  "radius": 4,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6,
+   7,
+   6,
+   7
+  ]
+ },
+ "1:852": {
+  "name": "Placeholder logo",
+  "type": "FRAME",
+  "x": 427,
+  "y": 3795,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:853": {
+  "name": "Płatności+Dostawcy",
+  "type": "FRAME",
+  "x": 427,
+  "y": 3795,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:854": {
+  "name": "Payment+Delivery",
+  "type": "FRAME",
+  "x": 160,
+  "y": 3833,
+  "w": 57,
+  "h": 36,
+  "radius": 4,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6,
+   7,
+   6,
+   7
+  ]
+ },
+ "1:855": {
+  "name": "Placeholder logo",
+  "type": "FRAME",
+  "x": 167,
+  "y": 3839,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:856": {
+  "name": "Płatności+Dostawcy",
+  "type": "FRAME",
+  "x": 167,
+  "y": 3839,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:857": {
+  "name": "Payment+Delivery",
+  "type": "FRAME",
+  "x": 225,
+  "y": 3833,
+  "w": 57,
+  "h": 36,
+  "radius": 4,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6,
+   7,
+   6,
+   7
+  ]
+ },
+ "1:858": {
+  "name": "Placeholder logo",
+  "type": "FRAME",
+  "x": 232,
+  "y": 3839,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:859": {
+  "name": "Płatności+Dostawcy",
+  "type": "FRAME",
+  "x": 232,
+  "y": 3839,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:860": {
+  "name": "Payment+Delivery",
+  "type": "FRAME",
+  "x": 290,
+  "y": 3833,
+  "w": 57,
+  "h": 36,
+  "radius": 4,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6,
+   7,
+   6,
+   7
+  ]
+ },
+ "1:861": {
+  "name": "Placeholder logo",
+  "type": "FRAME",
+  "x": 297,
+  "y": 3839,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:862": {
+  "name": "Płatności+Dostawcy",
+  "type": "FRAME",
+  "x": 297,
+  "y": 3839,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:863": {
+  "name": "Payment+Delivery",
+  "type": "FRAME",
+  "x": 355,
+  "y": 3833,
+  "w": 57,
+  "h": 36,
+  "radius": 4,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6,
+   7,
+   6,
+   7
+  ]
+ },
+ "1:864": {
+  "name": "Placeholder logo",
+  "type": "FRAME",
+  "x": 362,
+  "y": 3839,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:865": {
+  "name": "Płatności+Dostawcy",
+  "type": "FRAME",
+  "x": 362,
+  "y": 3839,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:866": {
+  "name": "Payment+Delivery",
+  "type": "FRAME",
+  "x": 420,
+  "y": 3833,
+  "w": 57,
+  "h": 36,
+  "radius": 4,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   6,
+   7,
+   6,
+   7
+  ]
+ },
+ "1:867": {
+  "name": "Placeholder logo",
+  "type": "FRAME",
+  "x": 427,
+  "y": 3839,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:868": {
+  "name": "Płatności+Dostawcy",
+  "type": "FRAME",
+  "x": 427,
+  "y": 3839,
+  "w": 43,
+  "h": 24,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:869": {
+  "name": "Nagrody",
+  "type": "FRAME",
+  "x": 704,
+  "y": 3719,
+  "w": 512,
+  "h": 192,
+  "stroke": "#e7e7e7",
+  "strokeWeight": 1,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   32,
+   32,
+   32,
+   32
+  ]
+ },
+ "1:870": {
+  "name": "Nagrody",
+  "type": "TEXT",
+  "x": 736,
+  "y": 3751,
+  "w": 448,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Nagrody",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:871": {
+  "name": "Frame 6",
+  "type": "FRAME",
+  "x": 736,
+  "y": 3789,
+  "w": 294,
+  "h": 90,
+  "layout": "HORIZONTAL",
+  "gap": 3,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:872": {
+  "name": "Dg_icon 2",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 736,
+  "y": 3789,
+  "w": 96,
+  "h": 44
+ },
+ "1:873": {
+  "name": "orly-oswietlenia 2",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 835,
+  "y": 3789,
+  "w": 96,
+  "h": 43
+ },
+ "1:874": {
+  "name": "e-gazele-biznesu-2021 2",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 934,
+  "y": 3789,
+  "w": 94,
+  "h": 43
+ },
+ "1:875": {
+  "name": "solidna-firma-2021 2",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 736,
+  "y": 3836,
+  "w": 96,
+  "h": 43
+ },
+ "1:876": {
+  "name": "polska-gwarancja-jakosci 2",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 835,
+  "y": 3836,
+  "w": 96,
+  "h": 43
+ },
+ "1:877": {
+  "name": "firma-godna-zaufania 2",
+  "type": "ROUNDED_RECTANGLE",
+  "x": 934,
+  "y": 3836,
+  "w": 51,
+  "h": 42
+ },
+ "1:878": {
+  "name": "Nasze sklepy",
+  "type": "FRAME",
+  "x": 1248,
+  "y": 3719,
+  "w": 512,
+  "h": 192,
+  "layout": "VERTICAL",
+  "gap": 24,
+  "padding": [
+   32,
+   32,
+   32,
+   32
+  ]
+ },
+ "1:879": {
+  "name": "Nasze sklepy",
+  "type": "TEXT",
+  "x": 1280,
+  "y": 3751,
+  "w": 448,
+  "h": 14,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Nasze sklepy",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 700,
+  "fontSize": 13,
+  "lineHeight": 14.3,
+  "letterSpacing": 0,
+  "autoResize": "HEIGHT",
+  "align": "LEFT"
+ },
+ "1:880": {
+  "name": "Flags",
+  "type": "FRAME",
+  "x": 1280,
+  "y": 3789,
+  "w": 312,
+  "h": 32,
+  "layout": "HORIZONTAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:881": {
+  "name": "flag",
+  "type": "FRAME",
+  "x": 1280,
+  "y": 3789,
+  "w": 32,
+  "h": 32,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:882": {
+  "name": "Flag",
+  "type": "FRAME",
+  "x": 1284,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:883": {
+  "name": "Flags",
+  "type": "FRAME",
+  "x": 1284,
+  "y": 3793,
+  "w": 24,
+  "h": 24
+ },
+ "1:884": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1284,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:885": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1284,
+  "y": 3805.01,
+  "w": 24,
+  "h": 11.99,
+  "fill": "#dc143c",
+  "fillAlpha": 1
+ },
+ "1:886": {
+  "name": "flag",
+  "type": "FRAME",
+  "x": 1320,
+  "y": 3789,
+  "w": 32,
+  "h": 32,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:887": {
+  "name": "Flag",
+  "type": "FRAME",
+  "x": 1324,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:888": {
+  "name": "Flags",
+  "type": "FRAME",
+  "x": 1324,
+  "y": 3793,
+  "w": 24,
+  "h": 24
+ },
+ "1:889": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1324,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#d80026",
+  "fillAlpha": 1
+ },
+ "1:890": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1324.73,
+  "y": 3809.16,
+  "w": 22.55,
+  "h": 7.84,
+  "fill": "#feda45",
+  "fillAlpha": 1
+ },
+ "1:891": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1324.74,
+  "y": 3793,
+  "w": 22.51,
+  "h": 7.83,
+  "fill": "#000000",
+  "fillAlpha": 1
+ },
+ "1:892": {
+  "name": "flag",
+  "type": "FRAME",
+  "x": 1360,
+  "y": 3789,
+  "w": 32,
+  "h": 32,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:893": {
+  "name": "Flag",
+  "type": "FRAME",
+  "x": 1364,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:894": {
+  "name": "Flags",
+  "type": "FRAME",
+  "x": 1364,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:895": {
+  "name": "photo [Vectorized]",
+  "type": "FRAME",
+  "x": 1364,
+  "y": 3793,
+  "w": 24,
+  "h": 24
+ },
+ "1:896": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1364,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffdb45",
+  "fillAlpha": 1
+ },
+ "1:897": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1364.73,
+  "y": 3793,
+  "w": 22.54,
+  "h": 7.83,
+  "fill": "#d80026",
+  "fillAlpha": 1
+ },
+ "1:898": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1364.73,
+  "y": 3809.16,
+  "w": 22.55,
+  "h": 7.84,
+  "fill": "#d80026",
+  "fillAlpha": 1
+ },
+ "1:900": {
+  "name": "flag",
+  "type": "FRAME",
+  "x": 1400,
+  "y": 3789,
+  "w": 32,
+  "h": 32,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:901": {
+  "name": "Flag",
+  "type": "FRAME",
+  "x": 1404,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:902": {
+  "name": "Flags",
+  "type": "FRAME",
+  "x": 1404,
+  "y": 3793,
+  "w": 24,
+  "h": 24
+ },
+ "1:903": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1404,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffdb45",
+  "fillAlpha": 1
+ },
+ "1:904": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1420.17,
+  "y": 3793.73,
+  "w": 7.83,
+  "h": 22.54,
+  "fill": "#d80026",
+  "fillAlpha": 1
+ },
+ "1:905": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1404,
+  "y": 3793.74,
+  "w": 7.83,
+  "h": 22.51,
+  "fill": "#0053b4",
+  "fillAlpha": 1
+ },
+ "1:906": {
+  "name": "flag",
+  "type": "FRAME",
+  "x": 1440,
+  "y": 3789,
+  "w": 32,
+  "h": 32,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:907": {
+  "name": "Flag",
+  "type": "FRAME",
+  "x": 1444,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:908": {
+  "name": "Flags",
+  "type": "FRAME",
+  "x": 1444,
+  "y": 3793,
+  "w": 24,
+  "h": 24
+ },
+ "1:909": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1444,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:910": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1460.17,
+  "y": 3793.74,
+  "w": 7.83,
+  "h": 22.52,
+  "fill": "#d80026",
+  "fillAlpha": 1
+ },
+ "1:911": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1444,
+  "y": 3793.73,
+  "w": 7.83,
+  "h": 22.52,
+  "fill": "#0053b4",
+  "fillAlpha": 1
+ },
+ "1:912": {
+  "name": "flag",
+  "type": "FRAME",
+  "x": 1480,
+  "y": 3789,
+  "w": 32,
+  "h": 32,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:913": {
+  "name": "Flag",
+  "type": "FRAME",
+  "x": 1484,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:914": {
+  "name": "Flags",
+  "type": "FRAME",
+  "x": 1484,
+  "y": 3793,
+  "w": 24,
+  "h": 24
+ },
+ "1:915": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1484,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#c9112e",
+  "fillAlpha": 1
+ },
+ "1:916": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1497.77,
+  "y": 3806.77,
+  "w": 10.12,
+  "h": 10.12,
+  "fill": "#fefefe",
+  "fillAlpha": 1
+ },
+ "1:917": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1499.03,
+  "y": 3810.48,
+  "w": 4.57,
+  "h": 6.14,
+  "fill": "#00226b",
+  "fillAlpha": 1
+ },
+ "1:918": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1499.03,
+  "y": 3808.03,
+  "w": 6.67,
+  "h": 5.23,
+  "fill": "#c9112e",
+  "fillAlpha": 1
+ },
+ "1:919": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1503.41,
+  "y": 3808.02,
+  "w": 4.22,
+  "h": 2.64,
+  "fill": "#00226b",
+  "fillAlpha": 1
+ },
+ "1:920": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1484.11,
+  "y": 3793.13,
+  "w": 10.11,
+  "h": 10.11,
+  "fill": "#fefefe",
+  "fillAlpha": 1
+ },
+ "1:921": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1488.48,
+  "y": 3793.36,
+  "w": 4.49,
+  "h": 5.97,
+  "fill": "#00226b",
+  "fillAlpha": 1
+ },
+ "1:922": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1486.31,
+  "y": 3796.72,
+  "w": 6.66,
+  "h": 5.26,
+  "fill": "#c9112e",
+  "fillAlpha": 1
+ },
+ "1:923": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1484.36,
+  "y": 3799.23,
+  "w": 4.43,
+  "h": 2.74,
+  "fill": "#00226b",
+  "fillAlpha": 1
+ },
+ "1:924": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1497.78,
+  "y": 3793.11,
+  "w": 10.09,
+  "h": 10.11,
+  "fill": "#fefefe",
+  "fillAlpha": 1
+ },
+ "1:925": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1499.02,
+  "y": 3793.37,
+  "w": 4.54,
+  "h": 6.07,
+  "fill": "#00226b",
+  "fillAlpha": 1
+ },
+ "1:926": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1499.03,
+  "y": 3796.74,
+  "w": 6.67,
+  "h": 5.24,
+  "fill": "#c9112e",
+  "fillAlpha": 1
+ },
+ "1:927": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1503.32,
+  "y": 3799.27,
+  "w": 4.3,
+  "h": 2.7,
+  "fill": "#00226b",
+  "fillAlpha": 1
+ },
+ "1:928": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1484.12,
+  "y": 3806.77,
+  "w": 10.11,
+  "h": 10.1,
+  "fill": "#fefefe",
+  "fillAlpha": 1
+ },
+ "1:929": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1488.43,
+  "y": 3810.56,
+  "w": 4.55,
+  "h": 6.06,
+  "fill": "#00226b",
+  "fillAlpha": 1
+ },
+ "1:930": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1486.32,
+  "y": 3808.03,
+  "w": 6.65,
+  "h": 5.25,
+  "fill": "#c9112e",
+  "fillAlpha": 1
+ },
+ "1:931": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1484.38,
+  "y": 3808.02,
+  "w": 4.31,
+  "h": 2.69,
+  "fill": "#00226b",
+  "fillAlpha": 1
+ },
+ "1:932": {
+  "name": "flag",
+  "type": "FRAME",
+  "x": 1520,
+  "y": 3789,
+  "w": 32,
+  "h": 32,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:933": {
+  "name": "Flag",
+  "type": "FRAME",
+  "x": 1524,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:934": {
+  "name": "Flags",
+  "type": "FRAME",
+  "x": 1524,
+  "y": 3793,
+  "w": 24,
+  "h": 24
+ },
+ "1:935": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1524.08,
+  "y": 3793.09,
+  "w": 23.83,
+  "h": 23.83,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:936": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1524.77,
+  "y": 3793.09,
+  "w": 22.42,
+  "h": 7.89,
+  "fill": "#ee1c23",
+  "fillAlpha": 1
+ },
+ "1:937": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1524.81,
+  "y": 3809.08,
+  "w": 22.39,
+  "h": 7.84,
+  "fill": "#21409a",
+  "fillAlpha": 1
+ },
+ "1:938": {
+  "name": "flag",
+  "type": "FRAME",
+  "x": 1560,
+  "y": 3789,
+  "w": 32,
+  "h": 32,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 0,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:939": {
+  "name": "Flag",
+  "type": "FRAME",
+  "x": 1564,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "radius": 100,
+  "layout": "VERTICAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:940": {
+  "name": "Flags",
+  "type": "FRAME",
+  "x": 1564,
+  "y": 3793,
+  "w": 24,
+  "h": 24
+ },
+ "1:941": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1564,
+  "y": 3793,
+  "w": 24,
+  "h": 24,
+  "fill": "#ffdb45",
+  "fillAlpha": 1
+ },
+ "1:942": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1573.4,
+  "y": 3793,
+  "w": 14.53,
+  "h": 10.45,
+  "fill": "#0053b4",
+  "fillAlpha": 1
+ },
+ "1:943": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1573.39,
+  "y": 3806.56,
+  "w": 14.51,
+  "h": 10.44,
+  "fill": "#0053b4",
+  "fillAlpha": 1
+ },
+ "1:944": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1564.08,
+  "y": 3794.45,
+  "w": 6.19,
+  "h": 8.99,
+  "fill": "#0053b4",
+  "fillAlpha": 1
+ },
+ "1:945": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1564.09,
+  "y": 3806.56,
+  "w": 6.17,
+  "h": 8.98,
+  "fill": "#0053b4",
+  "fillAlpha": 1
+ },
+ "1:946": {
+  "name": "Caption",
+  "type": "FRAME",
+  "x": 0,
+  "y": 3927,
+  "w": 1920,
+  "h": 121,
+  "fill": "#ffffff",
+  "fillAlpha": 1,
+  "layout": "VERTICAL",
+  "gap": 48,
+  "padding": [
+   32,
+   24,
+   32,
+   24
+  ]
+ },
+ "1:947": {
+  "name": "Content",
+  "type": "FRAME",
+  "x": 160,
+  "y": 3959,
+  "w": 1600,
+  "h": 57,
+  "layout": "VERTICAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:948": {
+  "name": "info VAT",
+  "type": "FRAME",
+  "x": 160,
+  "y": 3959,
+  "w": 1600,
+  "h": 36,
+  "layout": "HORIZONTAL",
+  "gap": 32,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:949": {
+  "name": "W sklepie prezentujemy ceny brutto (z VAT). Stawki VAT dla konsumentów z kraju: Polska.",
+  "type": "TEXT",
+  "x": 160,
+  "y": 3970.5,
+  "w": 474,
+  "h": 13,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "W sklepie prezentujemy ceny brutto (z VAT). Stawki VAT dla konsumentów z kraju: Polska.",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 12,
+  "lineHeight": 13.2,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:950": {
+  "name": "Divider",
+  "type": "VECTOR",
+  "x": 666,
+  "y": 3977,
+  "w": 890,
+  "h": 0,
+  "stroke": "#e7e7e7",
+  "strokeWeight": 1
+ },
+ "1:951": {
+  "name": "Logotypy",
+  "type": "FRAME",
+  "x": 1588,
+  "y": 3959,
+  "w": 172,
+  "h": 36,
+  "layout": "HORIZONTAL",
+  "gap": 8,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:952": {
+  "name": "Group 13",
+  "type": "FRAME",
+  "x": 1588,
+  "y": 3959,
+  "w": 98,
+  "h": 36
+ },
+ "1:953": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1588,
+  "y": 3959,
+  "w": 98,
+  "h": 36,
+  "fill": "#060606",
+  "fillAlpha": 1
+ },
+ "1:954": {
+  "name": "Design&Code",
+  "type": "FRAME",
+  "x": 1595,
+  "y": 3963.79,
+  "w": 63,
+  "h": 9.59
+ },
+ "1:955": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1653.13,
+  "y": 3965.8,
+  "w": 4.87,
+  "h": 5.56,
+  "fill": "#eeeeee",
+  "fillAlpha": 1
+ },
+ "1:956": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1646.96,
+  "y": 3964.08,
+  "w": 4.92,
+  "h": 7.28,
+  "fill": "#eeeeee",
+  "fillAlpha": 1
+ },
+ "1:957": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1641.01,
+  "y": 3965.8,
+  "w": 5.02,
+  "h": 5.56,
+  "fill": "#eeeeee",
+  "fillAlpha": 1
+ },
+ "1:958": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1633.84,
+  "y": 3963.98,
+  "w": 6.19,
+  "h": 7.37,
+  "fill": "#eeeeee",
+  "fillAlpha": 1
+ },
+ "1:959": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1627.33,
+  "y": 3964,
+  "w": 5.84,
+  "h": 7.36,
+  "fill": "#eeeeee",
+  "fillAlpha": 1
+ },
+ "1:960": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1621.67,
+  "y": 3965.8,
+  "w": 4.49,
+  "h": 5.45,
+  "fill": "#eeeeee",
+  "fillAlpha": 1
+ },
+ "1:961": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1615.34,
+  "y": 3965.8,
+  "w": 4.92,
+  "h": 7.58,
+  "fill": "#eeeeee",
+  "fillAlpha": 1
+ },
+ "1:962": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1612.99,
+  "y": 3963.79,
+  "w": 1.32,
+  "h": 7.46,
+  "fill": "#eeeeee",
+  "fillAlpha": 1
+ },
+ "1:963": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1607.59,
+  "y": 3965.8,
+  "w": 4.38,
+  "h": 5.56,
+  "fill": "#eeeeee",
+  "fillAlpha": 1
+ },
+ "1:964": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1601.8,
+  "y": 3965.8,
+  "w": 4.87,
+  "h": 5.56,
+  "fill": "#eeeeee",
+  "fillAlpha": 1
+ },
+ "1:965": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1595,
+  "y": 3964.08,
+  "w": 5.77,
+  "h": 7.18,
+  "fill": "#eeeeee",
+  "fillAlpha": 1
+ },
+ "1:966": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1594.86,
+  "y": 3977,
+  "w": 84.29,
+  "h": 12,
+  "fill": "#eeeeee",
+  "fillAlpha": 1
+ },
+ "1:967": {
+  "name": "suparfair_IdoSellShop_black 1",
+  "type": "FRAME",
+  "x": 1694,
+  "y": 3959,
+  "w": 66,
+  "h": 36,
+  "radius": 2
+ },
+ "1:968": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1694.27,
+  "y": 3959,
+  "w": 65.92,
+  "h": 36,
+  "fill": "#171717",
+  "fillAlpha": 1
+ },
+ "1:969": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1702.28,
+  "y": 3966.11,
+  "w": 4.01,
+  "h": 5.64,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:970": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1706.73,
+  "y": 3967.21,
+  "w": 4.64,
+  "h": 4.61,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:971": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1711.6,
+  "y": 3967.28,
+  "w": 6.65,
+  "h": 4.47,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:972": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1718.47,
+  "y": 3967.21,
+  "w": 4.49,
+  "h": 4.61,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:973": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1723.72,
+  "y": 3967.21,
+  "w": 2.31,
+  "h": 4.54,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:974": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1726.41,
+  "y": 3967.21,
+  "w": 4.49,
+  "h": 4.61,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:975": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1731.35,
+  "y": 3965.75,
+  "w": 4.68,
+  "h": 6.07,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:976": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1739.07,
+  "y": 3965.75,
+  "w": 4.67,
+  "h": 6.07,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:977": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1743.97,
+  "y": 3967.28,
+  "w": 4.63,
+  "h": 6.57,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:978": {
+  "name": "Clip path group",
+  "type": "FRAME",
+  "x": 1702.28,
+  "y": 3976.55,
+  "w": 50.07,
+  "h": 11.7
+ },
+ "1:979": {
+  "name": "clip0_89_292",
+  "type": "FRAME",
+  "x": 1702.28,
+  "y": 3976.55,
+  "w": 50.07,
+  "h": 11.7
+ },
+ "1:980": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1702.28,
+  "y": 3976.55,
+  "w": 50.07,
+  "h": 11.7,
+  "fill": "#000000",
+  "fillAlpha": 1
+ },
+ "1:981": {
+  "name": "Group",
+  "type": "FRAME",
+  "x": 1702.28,
+  "y": 3976.55,
+  "w": 50.07,
+  "h": 11.7
+ },
+ "1:982": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1702.28,
+  "y": 3976.76,
+  "w": 2.58,
+  "h": 11.28,
+  "fill": "#1aac7a",
+  "fillAlpha": 1
+ },
+ "1:983": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1705.99,
+  "y": 3976.76,
+  "w": 8.31,
+  "h": 11.49,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:984": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1715.11,
+  "y": 3980.1,
+  "w": 8.44,
+  "h": 8.16,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:985": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1724.07,
+  "y": 3976.55,
+  "w": 8.92,
+  "h": 11.7,
+  "fill": "#1aac7a",
+  "fillAlpha": 1
+ },
+ "1:986": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1733.63,
+  "y": 3980.1,
+  "w": 8.2,
+  "h": 8.15,
+  "fill": "#1aac7a",
+  "fillAlpha": 1
+ },
+ "1:987": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1742.69,
+  "y": 3976.76,
+  "w": 2.43,
+  "h": 11.28,
+  "fill": "#1aac7a",
+  "fillAlpha": 1
+ },
+ "1:988": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1746.31,
+  "y": 3976.76,
+  "w": 2.43,
+  "h": 11.28,
+  "fill": "#1aac7a",
+  "fillAlpha": 1
+ },
+ "1:989": {
+  "name": "Vector",
+  "type": "VECTOR",
+  "x": 1749.94,
+  "y": 3985.6,
+  "w": 2.41,
+  "h": 2.44,
+  "fill": "#ffffff",
+  "fillAlpha": 1
+ },
+ "1:990": {
+  "name": "Shop contact",
+  "type": "FRAME",
+  "x": 160,
+  "y": 4003,
+  "w": 1600,
+  "h": 13,
+  "layout": "HORIZONTAL",
+  "gap": 24,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:991": {
+  "name": "NIP: 6070082443",
+  "type": "TEXT",
+  "x": 160,
+  "y": 4003,
+  "w": 99,
+  "h": 13,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "NIP: 6070082443",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 12,
+  "lineHeight": 13.2,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:992": {
+  "name": "Tel",
+  "type": "FRAME",
+  "x": 283,
+  "y": 4003,
+  "w": 227,
+  "h": 13,
+  "layout": "HORIZONTAL",
+  "gap": 16,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:993": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 283,
+  "y": 4003,
+  "w": 95,
+  "h": 13,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:994": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 283,
+  "y": 4003,
+  "w": 95,
+  "h": 13,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:995": {
+  "name": "+48 668 806 323",
+  "type": "TEXT",
+  "x": 283,
+  "y": 4003,
+  "w": 95,
+  "h": 13,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "+48 668 806 323",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 12,
+  "lineHeight": 13.2,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:996": {
+  "name": "(Pn - Pt 7:00 - 15:00)",
+  "type": "TEXT",
+  "x": 394,
+  "y": 4003,
+  "w": 116,
+  "h": 13,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "(Pn - Pt 7:00 - 15:00)",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 12,
+  "lineHeight": 13.2,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:997": {
+  "name": "Mini button",
+  "type": "FRAME",
+  "x": 534,
+  "y": 4003,
+  "w": 81,
+  "h": 13,
+  "layout": "HORIZONTAL",
+  "gap": 4,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:998": {
+  "name": "Link text",
+  "type": "FRAME",
+  "x": 534,
+  "y": 4003,
+  "w": 81,
+  "h": 13,
+  "layout": "HORIZONTAL",
+  "gap": 10,
+  "padding": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "1:999": {
+  "name": "sklep@sollux.pl",
+  "type": "TEXT",
+  "x": 534,
+  "y": 4003,
+  "w": 81,
+  "h": 13,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "sklep@sollux.pl",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 12,
+  "lineHeight": 13.2,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:1000": {
+  "name": "Sollux Lighting Sp. z o.o.",
+  "type": "TEXT",
+  "x": 639,
+  "y": 4003,
+  "w": 129,
+  "h": 13,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Sollux Lighting Sp. z o.o.",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 12,
+  "lineHeight": 13.2,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ },
+ "1:1001": {
+  "name": "Władysława Łokietka 35, 64-840 Budzyń (POLSKA)",
+  "type": "TEXT",
+  "x": 792,
+  "y": 4003,
+  "w": 280,
+  "h": 13,
+  "fill": "#1e1e1e",
+  "fillAlpha": 1,
+  "text": "Władysława Łokietka 35, 64-840 Budzyń (POLSKA)",
+  "fontFamily": "Red Hat Display",
+  "fontWeight": 500,
+  "fontSize": 12,
+  "lineHeight": 13.2,
+  "letterSpacing": 0,
+  "autoResize": "WIDTH_AND_HEIGHT",
+  "align": "LEFT"
+ }
+}
