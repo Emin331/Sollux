@@ -1,13 +1,13 @@
 # Test report — strona vs. Figma
 
-_Wygenerowano: 2026-11-27T23:40:44.604Z_  
+_Wygenerowano: 2026-11-28T00:47:08.048Z_  
 URL: `file:///C:/Users/emina/OneDrive/Desktop/Layihe/index.html?static`  
 Tolerancja: pozycja/rozmiar ±1px (tekst: szerokość ±2px, wysokość ±1.5px), font-size dokładnie, kolor dokładnie.
 
 ## Podsumowanie
 
-- Sprawdzone wartości: **1220**
-- ✅ zgodne: **1220**
+- Sprawdzone wartości: **1272**
+- ✅ zgodne: **1272**
 - ❌ różne: **0**
 - Błędy w konsoli / overflow: **0**
 
@@ -20,8 +20,8 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | 1-hero | 99.17% | 99.7% |
 | 2-value-props-tiles | 98.87% | 99.34% |
 | 3-shader | 36.11% | 54.97% |
-| 4-footer | 97.05% | 97.85% |
-| 0-full-page | 85.69% | 90.02% |
+| 4-footer | 96.99% | 97.88% |
+| 0-full-page | 85.68% | 90.03% |
 
 > Uwaga: sekcja shader jest animacją WebGL (projekt zawiera statyczny zrzut), a hero ma interaktywne warstwy lamp — tam niższy wynik pikselowy jest oczekiwany. Wymiary i typografia tych sekcji są sprawdzone liczbowo poniżej.
 
@@ -36,7 +36,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | landing-pelny.webp — hero | strona (1920 → 949px) | 949x2000 | 97.88% |
 | ✅ | landing-pelny.webp — value props + kafelki | strona (1920 → 949px) | 949x2000 | 96.36% |
 | ✅ | landing-pelny.webp — shader | strona (1920 → 949px) | 949x2000 | 36.09% |
-| ✅ | landing-pelny.webp — footer | strona (1920 → 949px) | 949x2000 | 95.27% |
+| ✅ | landing-pelny.webp — footer | strona (1920 → 949px) | 949x2000 | 95.52% |
 
 > landing-pelny.webp jest zmniejszony do 949px, więc krawędzie tekstu różnią się wygładzaniem; shader to animacja (nie porównujemy pikseli).
 
@@ -44,7 +44,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 
 | | Test | Wynik |
 |---|---|---|
-| ✅ | Pasek postępu wypełnia się liniowo (po ~1,5 s ≈ 50%) | `scaleX = 0.52` |
+| ✅ | Pasek postępu wypełnia się liniowo (po ~1,5 s ≈ 50%) | `scaleX = 0.51` |
 | ✅ | Autoplay: zmiana slajdu po 3 s | `aktywny slajd = 2` |
 | ✅ | Crossfade 600 ms ease-in-out | `0.6s cubic-bezier(0.4, 0, 0.2, 1)` |
 | ✅ | Scale 1.05 → 1.0, 800 ms ease-out | `0.8s cubic-bezier(0, 0, 0.2, 1)` |
@@ -1118,6 +1118,52 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | Płatności+Dostawcy `1:841` | y | 3795 | 3795.89 | 0.89 |
 | ✅ | Płatności+Dostawcy `1:841` | width | 43 | 43 | 0 |
 | ✅ | Płatności+Dostawcy `1:841` | height | 24 | 24 | 0 |
+| ✅ | Płatności+Dostawcy `1:841` | saturation (filtr obrazu) | 0 | 0 | 0 |
+| ✅ | Płatności+Dostawcy `1:844` | x | 232 | 232 | 0 |
+| ✅ | Płatności+Dostawcy `1:844` | y | 3795 | 3795.89 | 0.89 |
+| ✅ | Płatności+Dostawcy `1:844` | width | 43 | 43 | 0 |
+| ✅ | Płatności+Dostawcy `1:844` | height | 24 | 24 | 0 |
+| ✅ | Płatności+Dostawcy `1:844` | saturation (filtr obrazu) | 0 | 0 | 0 |
+| ✅ | Płatności+Dostawcy `1:847` | x | 297 | 297 | 0 |
+| ✅ | Płatności+Dostawcy `1:847` | y | 3795 | 3795.89 | 0.89 |
+| ✅ | Płatności+Dostawcy `1:847` | width | 43 | 43 | 0 |
+| ✅ | Płatności+Dostawcy `1:847` | height | 24 | 24 | 0 |
+| ✅ | Płatności+Dostawcy `1:847` | saturation (filtr obrazu) | 0 | 0 | 0 |
+| ✅ | Płatności+Dostawcy `1:850` | x | 362 | 362 | 0 |
+| ✅ | Płatności+Dostawcy `1:850` | y | 3795 | 3795.89 | 0.89 |
+| ✅ | Płatności+Dostawcy `1:850` | width | 43 | 43 | 0 |
+| ✅ | Płatności+Dostawcy `1:850` | height | 24 | 24 | 0 |
+| ✅ | Płatności+Dostawcy `1:850` | saturation (filtr obrazu) | 0 | 0 | 0 |
+| ✅ | Płatności+Dostawcy `1:853` | x | 427 | 427 | 0 |
+| ✅ | Płatności+Dostawcy `1:853` | y | 3795 | 3795.89 | 0.89 |
+| ✅ | Płatności+Dostawcy `1:853` | width | 43 | 43 | 0 |
+| ✅ | Płatności+Dostawcy `1:853` | height | 24 | 24 | 0 |
+| ✅ | Płatności+Dostawcy `1:853` | saturation (filtr obrazu) | 0 | 0 | 0 |
+| ✅ | Płatności+Dostawcy `1:856` | x | 167 | 167 | 0 |
+| ✅ | Płatności+Dostawcy `1:856` | y | 3839 | 3839.89 | 0.89 |
+| ✅ | Płatności+Dostawcy `1:856` | width | 43 | 43 | 0 |
+| ✅ | Płatności+Dostawcy `1:856` | height | 24 | 24 | 0 |
+| ✅ | Płatności+Dostawcy `1:856` | saturation (filtr obrazu) | 0 | 0 | 0 |
+| ✅ | Płatności+Dostawcy `1:859` | x | 232 | 232 | 0 |
+| ✅ | Płatności+Dostawcy `1:859` | y | 3839 | 3839.89 | 0.89 |
+| ✅ | Płatności+Dostawcy `1:859` | width | 43 | 43 | 0 |
+| ✅ | Płatności+Dostawcy `1:859` | height | 24 | 24 | 0 |
+| ✅ | Płatności+Dostawcy `1:859` | saturation (filtr obrazu) | 0 | 0 | 0 |
+| ✅ | Płatności+Dostawcy `1:862` | x | 297 | 297 | 0 |
+| ✅ | Płatności+Dostawcy `1:862` | y | 3839 | 3839.89 | 0.89 |
+| ✅ | Płatności+Dostawcy `1:862` | width | 43 | 43 | 0 |
+| ✅ | Płatności+Dostawcy `1:862` | height | 24 | 24 | 0 |
+| ✅ | Płatności+Dostawcy `1:862` | saturation (filtr obrazu) | 0 | 0 | 0 |
+| ✅ | Płatności+Dostawcy `1:865` | x | 362 | 362 | 0 |
+| ✅ | Płatności+Dostawcy `1:865` | y | 3839 | 3839.89 | 0.89 |
+| ✅ | Płatności+Dostawcy `1:865` | width | 43 | 43 | 0 |
+| ✅ | Płatności+Dostawcy `1:865` | height | 24 | 24 | 0 |
+| ✅ | Płatności+Dostawcy `1:865` | saturation (filtr obrazu) | 0 | 0 | 0 |
+| ✅ | Płatności+Dostawcy `1:868` | x | 427 | 427 | 0 |
+| ✅ | Płatności+Dostawcy `1:868` | y | 3839 | 3839.89 | 0.89 |
+| ✅ | Płatności+Dostawcy `1:868` | width | 43 | 43 | 0 |
+| ✅ | Płatności+Dostawcy `1:868` | height | 24 | 24 | 0 |
+| ✅ | Płatności+Dostawcy `1:868` | saturation (filtr obrazu) | 0 | 0 | 0 |
 | ✅ | Payment+Delivery `1:854` | x | 160 | 160 | 0 |
 | ✅ | Payment+Delivery `1:854` | y | 3833 | 3833.89 | 0.89 |
 | ✅ | Payment+Delivery `1:854` | width | 57 | 57 | 0 |
@@ -1126,26 +1172,32 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | Dg_icon 2 `1:872` | y | 3789 | 3789.89 | 0.89 |
 | ✅ | Dg_icon 2 `1:872` | width | 96 | 96 | 0 |
 | ✅ | Dg_icon 2 `1:872` | height | 44 | 44 | 0 |
+| ✅ | Dg_icon 2 `1:872` | saturation (filtr obrazu) | 0 | 0 | 0 |
 | ✅ | orly-oswietlenia 2 `1:873` | x | 835 | 835 | 0 |
 | ✅ | orly-oswietlenia 2 `1:873` | y | 3789 | 3789.89 | 0.89 |
 | ✅ | orly-oswietlenia 2 `1:873` | width | 96 | 96 | 0 |
 | ✅ | orly-oswietlenia 2 `1:873` | height | 43 | 43 | 0 |
+| ✅ | orly-oswietlenia 2 `1:873` | saturation (filtr obrazu) | 0 | 0 | 0 |
 | ✅ | e-gazele-biznesu-2021 2 `1:874` | x | 934 | 934 | 0 |
 | ✅ | e-gazele-biznesu-2021 2 `1:874` | y | 3789 | 3789.89 | 0.89 |
 | ✅ | e-gazele-biznesu-2021 2 `1:874` | width | 94 | 94 | 0 |
 | ✅ | e-gazele-biznesu-2021 2 `1:874` | height | 43 | 43 | 0 |
+| ✅ | e-gazele-biznesu-2021 2 `1:874` | saturation (filtr obrazu) | 0 | 0 | 0 |
 | ✅ | solidna-firma-2021 2 `1:875` | x | 736 | 736 | 0 |
 | ✅ | solidna-firma-2021 2 `1:875` | y | 3836 | 3836.89 | 0.89 |
 | ✅ | solidna-firma-2021 2 `1:875` | width | 96 | 96 | 0 |
 | ✅ | solidna-firma-2021 2 `1:875` | height | 43 | 43 | 0 |
+| ✅ | solidna-firma-2021 2 `1:875` | saturation (filtr obrazu) | 0 | 0 | 0 |
 | ✅ | polska-gwarancja-jakosci 2 `1:876` | x | 835 | 835 | 0 |
 | ✅ | polska-gwarancja-jakosci 2 `1:876` | y | 3836 | 3836.89 | 0.89 |
 | ✅ | polska-gwarancja-jakosci 2 `1:876` | width | 96 | 96 | 0 |
 | ✅ | polska-gwarancja-jakosci 2 `1:876` | height | 43 | 43 | 0 |
+| ✅ | polska-gwarancja-jakosci 2 `1:876` | saturation (filtr obrazu) | 0 | 0 | 0 |
 | ✅ | firma-godna-zaufania 2 `1:877` | x | 934 | 934 | 0 |
 | ✅ | firma-godna-zaufania 2 `1:877` | y | 3836 | 3836.89 | 0.89 |
 | ✅ | firma-godna-zaufania 2 `1:877` | width | 51 | 51 | 0 |
 | ✅ | firma-godna-zaufania 2 `1:877` | height | 42 | 42 | 0 |
+| ✅ | firma-godna-zaufania 2 `1:877` | saturation (filtr obrazu) | 0 | 0 | 0 |
 | ✅ | Flags `1:880` | x | 1280 | 1280 | 0 |
 | ✅ | Flags `1:880` | y | 3789 | 3789.89 | 0.89 |
 | ✅ | Flags `1:880` | width | 312 | 312 | 0 |

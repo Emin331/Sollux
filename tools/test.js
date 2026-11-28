@@ -102,7 +102,7 @@ add('1:835', '.fbottom', 'box');
 ['1:837', '1:870', '1:879'].forEach((id, i) => add(id, `.fbox:nth-child(${i + 1}) .fbox__title`, 'text'));
 add('1:838', '.pay', 'box');
 add('1:839', '.pay li:nth-child(1)', 'box', { pad: 1 });
-add('1:841', '.pay li:nth-child(1) img', 'box');
+['1:841', '1:844', '1:847', '1:850', '1:853', '1:856', '1:859', '1:862', '1:865', '1:868'].forEach((id, i) => add(id, `.pay li:nth-child(${i + 1}) img`, 'box'));
 add('1:854', '.pay li:nth-child(6)', 'box');
 ['1:872', '1:873', '1:874', '1:875', '1:876', '1:877'].forEach((id, i) => add(id, `.awards img:nth-child(${i + 1})`, 'box'));
 add('1:880', '.flags', 'box');
@@ -140,7 +140,7 @@ async function measure(page) {
         gap: parseFloat(cs.rowGap) || parseFloat(cs.columnGap) || 0,
         fontSize: parseFloat(cs.fontSize), fontWeight: +cs.fontWeight, lineHeight: parseFloat(cs.lineHeight),
         letterSpacing: cs.letterSpacing === 'normal' ? 0 : parseFloat(cs.letterSpacing), fontFamily: cs.fontFamily,
-        border: cs.boxShadow !== 'none' ? cs.boxShadow : cs.borderTopWidth + ' ' + cs.borderTopColor,
+        filter: cs.filter, border: cs.boxShadow !== 'none' ? cs.boxShadow : cs.borderTopWidth + ' ' + cs.borderTopColor,
       } };
       if (m.kind === 'text' || m.kind === 'textOnly') {
         // text box like Figma: x/width from the glyph run, y/height from line boxes (line-height)
@@ -204,6 +204,12 @@ function compare(measured) {
     if (m.pad && s.padding) {
       ['padding-top', 'padding-right', 'padding-bottom', 'padding-left'].forEach((p, i) => num(p, s.padding[i], g.cs.pad[i], 0.5));
       if (s.gap) num('gap', s.gap, g.cs.gap, 0.5);
+    }
+    if (s.saturation != null) {
+      const f = g.cs.filter || 'none';
+      const gm = f.match(/grayscale\(([\d.]+)\)/), sm = f.match(/saturate\(([\d.]+)\)/);
+      const sat = gm ? 1 - parseFloat(gm[1]) : sm ? parseFloat(sm[1]) : 1;
+      push(m, 'saturation (filtr obrazu)', s.saturation, sat, Math.abs(sat - s.saturation) < 0.05);
     }
     if (m.border && s.stroke) push(m, 'border', s.stroke + ' ' + s.strokeWeight + 'px', g.cs.border, /231, 231, 231|#e7e7e7/.test(g.cs.border) && /1px/.test(g.cs.border));
   }

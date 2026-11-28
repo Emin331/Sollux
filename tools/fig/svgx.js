@@ -23,7 +23,8 @@ function paintAttr(p,n){const w=n.size.x,h=n.size.y;const op=p.opacity==null?1:p
  if(p.type=='IMAGE'){const h=hx(p.image.hash);const pid='p'+(uid++);const iw=p.originalImageWidth,ih=p.originalImageHeight;let x=0,y=0,W=w,H=h_=h;let el;
   if(p.imageScaleMode=='STRETCH'&&p.transform){const t=p.transform;W=w/t.m00;H=n.size.y/t.m11;x=-t.m02*W;y=-t.m12*H;el=`<image href="${opt.imgBase}${imgExt[h]}" x="${x}" y="${y}" width="${W}" height="${H}" preserveAspectRatio="none"/>`;}
   else{const par=p.imageScaleMode=='FIT'?'xMidYMid meet':'xMidYMid slice';el=`<image href="${opt.imgBase}${imgExt[h]}" width="${w}" height="${n.size.y}" preserveAspectRatio="${par}"/>`;}
-  defs.push(`<pattern id="${pid}" patternUnits="userSpaceOnUse" width="${w}" height="${n.size.y}">${el}</pattern>`);return{fill:`url(#${pid})`,op};}
+  const flt=p.imageFilters||p.paintFilter;if(flt&&flt.vibrance){const fid='f'+(uid++);defs.push('<filter id="'+fid+'"><feColorMatrix type="saturate" values="'+Math.max(0,1+flt.vibrance)+'"/></filter>');el='<g filter="url(#'+fid+')">'+el+'</g>';}
+ defs.push(`<pattern id="${pid}" patternUnits="userSpaceOnUse" width="${w}" height="${n.size.y}">${el}</pattern>`);return{fill:`url(#${pid})`,op};}
  return null;}
 function rectPath(n){const w=n.size.x,h=n.size.y;let r=[n.cornerRadius||0,n.cornerRadius||0,n.cornerRadius||0,n.cornerRadius||0];
  if(n.rectangleCornerRadiiIndependent)r=[n.rectangleTopLeftCornerRadius||0,n.rectangleTopRightCornerRadius||0,n.rectangleBottomRightCornerRadius||0,n.rectangleBottomLeftCornerRadius||0];

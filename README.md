@@ -1,4 +1,4 @@
-# SOLLUX — landing page (zadanie rekrutacyjne IdoMods, Frontend)
+# Sollux New — landing page (zadanie rekrutacyjne IdoMods, Frontend)
 
 Landing page zakodowany na podstawie projektu w Figmie. Czysty **HTML + CSS + JavaScript**: bez frameworków, bez bundlera i bez zależności w runtime.
 
