@@ -226,8 +226,8 @@
    "sel": ".nav__links li:nth-child(2) .nav__link > span",
    "prop": "width",
    "fig": 43,
-   "site": 42.38,
-   "diff": -0.62,
+   "site": 42.39,
+   "diff": -0.61,
    "ok": true,
    "unit": "px"
   },
@@ -1744,8 +1744,8 @@
    "sel": ".hero .btn",
    "prop": "width",
    "fig": 198,
-   "site": 197.34,
-   "diff": -0.66,
+   "site": 197.33,
+   "diff": -0.67,
    "ok": true,
    "unit": "px"
   },
@@ -1854,8 +1854,8 @@
    "sel": ".hero .btn",
    "prop": "width",
    "fig": 150,
-   "site": 149.34,
-   "diff": -0.66,
+   "site": 149.33,
+   "diff": -0.67,
    "ok": true,
    "unit": "px"
   },
@@ -4835,8 +4835,8 @@
    "sel": ".tile--thoro .btn",
    "prop": "width",
    "fig": 218,
-   "site": 217.91,
-   "diff": -0.09,
+   "site": 217.89,
+   "diff": -0.11,
    "ok": true,
    "unit": "px"
   },
@@ -4945,8 +4945,8 @@
    "sel": ".tile--thoro .btn",
    "prop": "width",
    "fig": 170,
-   "site": 169.91,
-   "diff": -0.09,
+   "site": 169.89,
+   "diff": -0.11,
    "ok": true,
    "unit": "px"
   },
@@ -6001,8 +6001,8 @@
    "sel": ".tile--catalog .btn",
    "prop": "width",
    "fig": 171,
-   "site": 170.48,
-   "diff": -0.52,
+   "site": 170.47,
+   "diff": -0.53,
    "ok": true,
    "unit": "px"
   },
@@ -6111,8 +6111,8 @@
    "sel": ".tile--catalog .btn",
    "prop": "width",
    "fig": 123,
-   "site": 122.48,
-   "diff": -0.52,
+   "site": 122.47,
+   "diff": -0.53,
    "ok": true,
    "unit": "px"
   },
@@ -6584,8 +6584,8 @@
    "sel": ".tile--smart .btn",
    "prop": "width",
    "fig": 251,
-   "site": 250.34,
-   "diff": -0.66,
+   "site": 250.33,
+   "diff": -0.67,
    "ok": true,
    "unit": "px"
   },
@@ -6694,8 +6694,8 @@
    "sel": ".tile--smart .btn",
    "prop": "width",
    "fig": 203,
-   "site": 202.34,
-   "diff": -0.66,
+   "site": 202.33,
+   "diff": -0.67,
    "ok": true,
    "unit": "px"
   },
@@ -8168,8 +8168,8 @@
    "sel": ".fcol:nth-child(1) li:nth-child(4) a",
    "prop": "width",
    "fig": 130,
-   "site": 129.8,
-   "diff": -0.2,
+   "site": 129.78,
+   "diff": -0.22,
    "ok": true,
    "unit": "px"
   },
@@ -8828,8 +8828,8 @@
    "sel": ".fcol:nth-child(2) li:nth-child(5) a",
    "prop": "width",
    "fig": 102,
-   "site": 101.5,
-   "diff": -0.5,
+   "site": 101.48,
+   "diff": -0.52,
    "ok": true,
    "unit": "px"
   },
@@ -9818,8 +9818,8 @@
    "sel": ".fcol:nth-child(4) li:nth-child(2) a",
    "prop": "width",
    "fig": 26,
-   "site": 25.36,
-   "diff": -0.64,
+   "site": 25.38,
+   "diff": -0.62,
    "ok": true,
    "unit": "px"
   },
@@ -13030,8 +13030,8 @@
    "sel": ".vat p",
    "prop": "width",
    "fig": 474,
-   "site": 473.08,
-   "diff": -0.92,
+   "site": 473.09,
+   "diff": -0.91,
    "ok": true,
    "unit": "px"
   },
@@ -14023,7 +14023,7 @@
   {
    "name": "Pasek postępu wypełnia się liniowo (po ~1,5 s ≈ 50%)",
    "pass": true,
-   "detail": "scaleX = 0.51"
+   "detail": "scaleX = 0.50"
   },
   {
    "name": "Autoplay: zmiana slajdu po 3 s",

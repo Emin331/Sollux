@@ -676,8 +676,9 @@ h1, h2, h3, p { margin: 0; }
   .glow__content { padding: 160px 16px 0; }
   .glow__title { font-size: 32px; }
   .footer__top { padding: 56px 0 40px; }
-  .footer__links { gap: 32px 40px; }
-  .fcol { flex: 1 1 40%; }
+  /* phone: one column — the longest links (~170px) do not fit half of the screen */
+  .footer__links { flex-direction: column; flex-wrap: nowrap; gap: 32px; }
+  .fcol { flex: none; }
   .contact { gap: 8px 16px; }
 }
 

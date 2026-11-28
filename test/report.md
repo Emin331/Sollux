@@ -1,7 +1,7 @@
 # Test report — strona vs. Figma
 
-_Wygenerowano: 2026-11-28T00:47:08.048Z_  
-URL: `file:///C:/Users/emina/OneDrive/Desktop/Layihe/index.html?static`  
+_Wygenerowano: 2026-11-28T17:45:47.703Z_  
+URL: `file:///C:/Users/emina/OneDrive/Desktop/Sollux%20New/index.html?static`  
 Tolerancja: pozycja/rozmiar ±1px (tekst: szerokość ±2px, wysokość ±1.5px), font-size dokładnie, kolor dokładnie.
 
 ## Podsumowanie
@@ -44,7 +44,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 
 | | Test | Wynik |
 |---|---|---|
-| ✅ | Pasek postępu wypełnia się liniowo (po ~1,5 s ≈ 50%) | `scaleX = 0.51` |
+| ✅ | Pasek postępu wypełnia się liniowo (po ~1,5 s ≈ 50%) | `scaleX = 0.50` |
 | ✅ | Autoplay: zmiana slajdu po 3 s | `aktywny slajd = 2` |
 | ✅ | Crossfade 600 ms ease-in-out | `0.6s cubic-bezier(0.4, 0, 0.2, 1)` |
 | ✅ | Scale 1.05 → 1.0, 800 ms ease-out | `0.8s cubic-bezier(0, 0, 0.2, 1)` |
@@ -80,7 +80,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | Lampy `1:547` | font-family | Red Hat Display | Red Hat Display |  |
 | ✅ | Kolory `1:552` | x | 471 | 471 | 0 |
 | ✅ | Kolory `1:552` | y | 33.5 | 34.1 | 0.6 |
-| ✅ | Kolory `1:552` | width | 43 | 42.38 | -0.62 |
+| ✅ | Kolory `1:552` | width | 43 | 42.39 | -0.61 |
 | ✅ | Kolory `1:552` | height | 17 | 16.8 | -0.2 |
 | ✅ | Kolory `1:552` | font-size | 14 | 14 | 0 |
 | ✅ | Kolory `1:552` | font-weight | 700 | 700 | 0 |
@@ -218,7 +218,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | Kolor i forma w nowym świetle `1:511` | font-family | Red Hat Display | Red Hat Display |  |
 | ✅ | Button `1:512` | x | 160 | 160 | 0 |
 | ✅ | Button `1:512` | y | 604 | 604 | 0 |
-| ✅ | Button `1:512` | width | 198 | 197.34 | -0.66 |
+| ✅ | Button `1:512` | width | 198 | 197.33 | -0.67 |
 | ✅ | Button `1:512` | height | 51 | 51.19 | 0.19 |
 | ✅ | Button `1:512` | background | #f2bf25 | #f2bf25 |  |
 | ✅ | Button `1:512` | border-radius | 100 | 100 | 0 |
@@ -228,7 +228,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | Button `1:512` | padding-left | 24 | 24 | 0 |
 | ✅ | Sprawdź bestsellery `1:513` | x | 184 | 184 | 0 |
 | ✅ | Sprawdź bestsellery `1:513` | y | 620 | 619.9 | -0.1 |
-| ✅ | Sprawdź bestsellery `1:513` | width | 150 | 149.34 | -0.66 |
+| ✅ | Sprawdź bestsellery `1:513` | width | 150 | 149.33 | -0.67 |
 | ✅ | Sprawdź bestsellery `1:513` | height | 19 | 19.2 | 0.2 |
 | ✅ | Sprawdź bestsellery `1:513` | font-size | 16 | 16 | 0 |
 | ✅ | Sprawdź bestsellery `1:513` | font-weight | 700 | 700 | 0 |
@@ -499,7 +499,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | Poznaj lampy premium `1:637` | font-family | Red Hat Display | Red Hat Display |  |
 | ✅ | Button `1:638` | x | 208 | 208 | 0 |
 | ✅ | Button `1:638` | y | 1785 | 1784.7 | -0.3 |
-| ✅ | Button `1:638` | width | 218 | 217.91 | -0.09 |
+| ✅ | Button `1:638` | width | 218 | 217.89 | -0.11 |
 | ✅ | Button `1:638` | height | 51 | 51.19 | 0.19 |
 | ✅ | Button `1:638` | background | #101011 | #101011 |  |
 | ✅ | Button `1:638` | border-radius | 100 | 100 | 0 |
@@ -509,7 +509,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | Button `1:638` | padding-left | 24 | 24 | 0 |
 | ✅ | Odwiedź sklep THORO `1:639` | x | 232 | 232 | 0 |
 | ✅ | Odwiedź sklep THORO `1:639` | y | 1801 | 1800.6 | -0.4 |
-| ✅ | Odwiedź sklep THORO `1:639` | width | 170 | 169.91 | -0.09 |
+| ✅ | Odwiedź sklep THORO `1:639` | width | 170 | 169.89 | -0.11 |
 | ✅ | Odwiedź sklep THORO `1:639` | height | 19 | 19.2 | 0.2 |
 | ✅ | Odwiedź sklep THORO `1:639` | font-size | 16 | 16 | 0 |
 | ✅ | Odwiedź sklep THORO `1:639` | font-weight | 700 | 700 | 0 |
@@ -605,7 +605,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | Odkryj najnowszy katalog `1:677` | font-family | Red Hat Display | Red Hat Display |  |
 | ✅ | Button `1:678` | x | 208 | 208 | 0 |
 | ✅ | Button `1:678` | y | 2319 | 2318.7 | -0.3 |
-| ✅ | Button `1:678` | width | 171 | 170.48 | -0.52 |
+| ✅ | Button `1:678` | width | 171 | 170.47 | -0.53 |
 | ✅ | Button `1:678` | height | 51 | 51.19 | 0.19 |
 | ✅ | Button `1:678` | background | #101011 | #101011 |  |
 | ✅ | Button `1:678` | border-radius | 100 | 100 | 0 |
@@ -615,7 +615,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | Button `1:678` | padding-left | 24 | 24 | 0 |
 | ✅ | Sprawdź katalog `1:679` | x | 232 | 232 | 0 |
 | ✅ | Sprawdź katalog `1:679` | y | 2335 | 2334.6 | -0.4 |
-| ✅ | Sprawdź katalog `1:679` | width | 123 | 122.48 | -0.52 |
+| ✅ | Sprawdź katalog `1:679` | width | 123 | 122.47 | -0.53 |
 | ✅ | Sprawdź katalog `1:679` | height | 19 | 19.2 | 0.2 |
 | ✅ | Sprawdź katalog `1:679` | font-size | 16 | 16 | 0 |
 | ✅ | Sprawdź katalog `1:679` | font-weight | 700 | 700 | 0 |
@@ -658,7 +658,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | Przymierz lampę w aplikacji `1:704` | font-family | Red Hat Display | Red Hat Display |  |
 | ✅ | Button `1:705` | x | 1160 | 1160 | 0 |
 | ✅ | Button `1:705` | y | 2319 | 2318.7 | -0.3 |
-| ✅ | Button `1:705` | width | 251 | 250.34 | -0.66 |
+| ✅ | Button `1:705` | width | 251 | 250.33 | -0.67 |
 | ✅ | Button `1:705` | height | 51 | 51.19 | 0.19 |
 | ✅ | Button `1:705` | background | #101011 | #101011 |  |
 | ✅ | Button `1:705` | border-radius | 100 | 100 | 0 |
@@ -668,7 +668,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | Button `1:705` | padding-left | 24 | 24 | 0 |
 | ✅ | Pobierz aplikacje na telefon `1:706` | x | 1184 | 1184 | 0 |
 | ✅ | Pobierz aplikacje na telefon `1:706` | y | 2335 | 2334.6 | -0.4 |
-| ✅ | Pobierz aplikacje na telefon `1:706` | width | 203 | 202.34 | -0.66 |
+| ✅ | Pobierz aplikacje na telefon `1:706` | width | 203 | 202.33 | -0.67 |
 | ✅ | Pobierz aplikacje na telefon `1:706` | height | 19 | 19.2 | 0.2 |
 | ✅ | Pobierz aplikacje na telefon `1:706` | font-size | 16 | 16 | 0 |
 | ✅ | Pobierz aplikacje na telefon `1:706` | font-weight | 700 | 700 | 0 |
@@ -802,7 +802,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | Chcę zareklamować produkt `1:749` | font-family | Red Hat Display | Red Hat Display |  |
 | ✅ | Informacje o wymianie `1:752` | x | 701 | 701 | 0 |
 | ✅ | Informacje o wymianie `1:752` | y | 3557 | 3556.24 | -0.76 |
-| ✅ | Informacje o wymianie `1:752` | width | 130 | 129.8 | -0.2 |
+| ✅ | Informacje o wymianie `1:752` | width | 130 | 129.78 | -0.22 |
 | ✅ | Informacje o wymianie `1:752` | height | 14 | 14.3 | 0.3 |
 | ✅ | Informacje o wymianie `1:752` | font-size | 13 | 13 | 0 |
 | ✅ | Informacje o wymianie `1:752` | font-weight | 500 | 500 | 0 |
@@ -862,7 +862,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | Lista zakupionych produktów `1:770` | font-family | Red Hat Display | Red Hat Display |  |
 | ✅ | Historia transakcji `1:773` | x | 962 | 962 | 0 |
 | ✅ | Historia transakcji `1:773` | y | 3585 | 3584.24 | -0.76 |
-| ✅ | Historia transakcji `1:773` | width | 102 | 101.5 | -0.5 |
+| ✅ | Historia transakcji `1:773` | width | 102 | 101.48 | -0.52 |
 | ✅ | Historia transakcji `1:773` | height | 14 | 14.3 | 0.3 |
 | ✅ | Historia transakcji `1:773` | font-size | 13 | 13 | 0 |
 | ✅ | Historia transakcji `1:773` | font-weight | 500 | 500 | 0 |
@@ -952,7 +952,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | O nas `1:803` | font-family | Red Hat Display | Red Hat Display |  |
 | ✅ | FAQ `1:806` | x | 1488 | 1488 | 0 |
 | ✅ | FAQ `1:806` | y | 3501 | 3500.24 | -0.76 |
-| ✅ | FAQ `1:806` | width | 26 | 25.36 | -0.64 |
+| ✅ | FAQ `1:806` | width | 26 | 25.38 | -0.62 |
 | ✅ | FAQ `1:806` | height | 14 | 14.3 | 0.3 |
 | ✅ | FAQ `1:806` | font-size | 13 | 13 | 0 |
 | ✅ | FAQ `1:806` | font-weight | 500 | 500 | 0 |
@@ -1244,7 +1244,7 @@ Pliki: `test/overlay/*-blend50.png` (50% przezroczystości) i `*-difference.png`
 | ✅ | info VAT `1:948` | height | 36 | 36 | 0 |
 | ✅ | W sklepie prezentujemy ceny brutto (z VA `1:949` | x | 160 | 160 | 0 |
 | ✅ | W sklepie prezentujemy ceny brutto (z VA `1:949` | y | 3970.5 | 3970.79 | 0.29 |
-| ✅ | W sklepie prezentujemy ceny brutto (z VA `1:949` | width | 474 | 473.08 | -0.92 |
+| ✅ | W sklepie prezentujemy ceny brutto (z VA `1:949` | width | 474 | 473.09 | -0.91 |
 | ✅ | W sklepie prezentujemy ceny brutto (z VA `1:949` | height | 13 | 13.2 | 0.2 |
 | ✅ | W sklepie prezentujemy ceny brutto (z VA `1:949` | font-size | 12 | 12 | 0 |
 | ✅ | W sklepie prezentujemy ceny brutto (z VA `1:949` | font-weight | 500 | 500 | 0 |
