@@ -30,7 +30,6 @@ design/spec.json            wartości z Figmy (pozycje, rozmiary, kolory, typogr
 design/reference/           render ramki z Figmy 1920×4048 (wzorzec do testu overlay)
 design/uploads/             osobno przesłane pliki (lampy, slajd 2, komentarze, pełny widok)
 test/                       wyniki testu: report.md, zrzuty ekranu, overlay
-conversation-log/           pełny zapis rozmowy (JSON)
 ```
 
 ## Wytyczne z komentarzy w Figmie
@@ -98,7 +97,3 @@ Pozostałe różnice pikselowe to wygładzanie krawędzi tekstu (Chrome i Figma 
 - **Środek sekcji shader:** w projekcie ta sekcja jest zrzutem ekranu innej strony z paskiem przewijania, więc jej treść jest przesunięta o ok. 8 px w lewo. Na stronie treść jest dokładnie wyśrodkowana.
 - **Zaokrąglanie tekstu:** Figma układa pola tekstowe na pełnych pikselach (np. 13 px × 1.1 = 14,3 → pole 14 px). Strona robi to samo: wysokości przez CSS, szerokości przez mały skrypt `snapText` w `main.js`. Bez tego rzędy linków przesuwały się o 1–3 px.
 - **Mobile/tablet:** projekt istnieje tylko w wersji 1920 px, więc widoki mobilne zostały zaprojektowane w tym samym stylu.
-
-## Log pracy
-
-Pełny zapis rozmowy jest w `conversation-log/conversation.json`, razem z listą użytych narzędzi, skilli i serwerów MCP. Klucze, hasła i dane osobowe niezwiązane z zadaniem zostały usunięte. Eksport: `node tools/export-chat.js <ścieżka-do-pliku.jsonl>`.

@@ -63,6 +63,4 @@ Figma qeydlərinin hamısı yerinə yetirildi:
 
 ## 6. Göndərməzdən əvvəl
 
-- Söhbət `conversation-log/conversation.json` faylına ixrac edilib. E-poçt və istifadəçi adınız təmizlənib.
-- Ən son yeniləmə üçün sonda yenidən bunu işlədin: `node tools/export-chat.js`
 - Böyük faylları (`design/idomods.fig`, `design/img`, `design/fig`, `tools/node_modules`) göndərməyə ehtiyac yoxdur. Onlar `.gitignore`-dadır.
