@@ -24,6 +24,9 @@ function walk(id, ax, ay) {
   if (fill) { s.fill = hex(fill.color); s.fillAlpha = r2((fill.opacity == null ? 1 : fill.opacity) * fill.color.a); }
   if (stroke && n.strokeWeight) { s.stroke = hex(stroke.color); s.strokeWeight = n.strokeWeight; }
   if (n.cornerRadius) s.radius = r2(n.cornerRadius);
+  const img = (n.fillPaints || []).find(p => p.visible !== false && p.type === 'IMAGE');
+  const flt = img && (img.imageFilters || img.paintFilter);
+  if (flt && flt.vibrance) s.saturation = Math.max(0, 1 + flt.vibrance);
   if (n.stackMode) {
     s.layout = n.stackMode;
     s.gap = n.stackSpacing || 0;

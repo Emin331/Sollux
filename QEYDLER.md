@@ -1,4 +1,4 @@
-# Qeydlər: nə edildi (addım-addım)
+# Sollux New — qeydlər: nə edildi (addım-addım)
 
 ## 1. Analiz
 
@@ -51,6 +51,7 @@ Figma qeydlərinin hamısı yerinə yetirildi:
 9. Mobil versiyada shader başlığında sətirlər arası məsafə çox böyük idi. Düzəldildi.
 10. Ekran ölçüsü dəyişəndə shader bölməsi ekrandan kənardadırsa, qara qalırdı. İndi dərhal yenidən çəkilir. Bu səhvin təkrarlanmaması üçün testə ayrıca yoxlama əlavə edildi.
 11. Göndərdiyiniz lampa PNG-lərinin kənarları daha təmizdir. Saytda onlar istifadə edildi.
+13. Ödəniş (10) və mükafat (6) loqoları saytda rəngli idi, `.fig`-də isə boz idi ("vibrance −1" filtri). Alət bu filtri oxumurdu, ona görə test də səhvi görmürdü. Düzəldildi: sayt (`grayscale`), test etalonu və testə yeni "saturation" yoxlaması (16 loqo).
 12. Ekran eni 900–1700px olanda hero-dakı sol ox başlığın üstünə düşürdü. Mətnə sol və sağdan boşluq verildi. 1920-də heç nə dəyişmədi.
 
 ## 5. Qalan fərqlər və səbəbləri

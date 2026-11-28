@@ -1,5 +1,5 @@
 {
-  "name": "sollux-landing-tools",
+  "name": "sollux-new-tools",
   "private": true,
   "description": "Dev tools: .fig decoding, asset export, build and the overlay/numeric test. The website itself needs none of this.",
   "scripts": {

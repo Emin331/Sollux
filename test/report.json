@@ -11639,6 +11639,512 @@
    "unit": "px"
   },
   {
+   "id": "1:841",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(1) img",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
+  },
+  {
+   "id": "1:844",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(2) img",
+   "prop": "x",
+   "fig": 232,
+   "site": 232,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:844",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(2) img",
+   "prop": "y",
+   "fig": 3795,
+   "site": 3795.89,
+   "diff": 0.89,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:844",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(2) img",
+   "prop": "width",
+   "fig": 43,
+   "site": 43,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:844",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(2) img",
+   "prop": "height",
+   "fig": 24,
+   "site": 24,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:844",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(2) img",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
+  },
+  {
+   "id": "1:847",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(3) img",
+   "prop": "x",
+   "fig": 297,
+   "site": 297,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:847",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(3) img",
+   "prop": "y",
+   "fig": 3795,
+   "site": 3795.89,
+   "diff": 0.89,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:847",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(3) img",
+   "prop": "width",
+   "fig": 43,
+   "site": 43,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:847",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(3) img",
+   "prop": "height",
+   "fig": 24,
+   "site": 24,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:847",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(3) img",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
+  },
+  {
+   "id": "1:850",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(4) img",
+   "prop": "x",
+   "fig": 362,
+   "site": 362,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:850",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(4) img",
+   "prop": "y",
+   "fig": 3795,
+   "site": 3795.89,
+   "diff": 0.89,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:850",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(4) img",
+   "prop": "width",
+   "fig": 43,
+   "site": 43,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:850",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(4) img",
+   "prop": "height",
+   "fig": 24,
+   "site": 24,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:850",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(4) img",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
+  },
+  {
+   "id": "1:853",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(5) img",
+   "prop": "x",
+   "fig": 427,
+   "site": 427,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:853",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(5) img",
+   "prop": "y",
+   "fig": 3795,
+   "site": 3795.89,
+   "diff": 0.89,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:853",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(5) img",
+   "prop": "width",
+   "fig": 43,
+   "site": 43,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:853",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(5) img",
+   "prop": "height",
+   "fig": 24,
+   "site": 24,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:853",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(5) img",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
+  },
+  {
+   "id": "1:856",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(6) img",
+   "prop": "x",
+   "fig": 167,
+   "site": 167,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:856",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(6) img",
+   "prop": "y",
+   "fig": 3839,
+   "site": 3839.89,
+   "diff": 0.89,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:856",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(6) img",
+   "prop": "width",
+   "fig": 43,
+   "site": 43,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:856",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(6) img",
+   "prop": "height",
+   "fig": 24,
+   "site": 24,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:856",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(6) img",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
+  },
+  {
+   "id": "1:859",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(7) img",
+   "prop": "x",
+   "fig": 232,
+   "site": 232,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:859",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(7) img",
+   "prop": "y",
+   "fig": 3839,
+   "site": 3839.89,
+   "diff": 0.89,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:859",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(7) img",
+   "prop": "width",
+   "fig": 43,
+   "site": 43,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:859",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(7) img",
+   "prop": "height",
+   "fig": 24,
+   "site": 24,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:859",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(7) img",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
+  },
+  {
+   "id": "1:862",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(8) img",
+   "prop": "x",
+   "fig": 297,
+   "site": 297,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:862",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(8) img",
+   "prop": "y",
+   "fig": 3839,
+   "site": 3839.89,
+   "diff": 0.89,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:862",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(8) img",
+   "prop": "width",
+   "fig": 43,
+   "site": 43,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:862",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(8) img",
+   "prop": "height",
+   "fig": 24,
+   "site": 24,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:862",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(8) img",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
+  },
+  {
+   "id": "1:865",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(9) img",
+   "prop": "x",
+   "fig": 362,
+   "site": 362,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:865",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(9) img",
+   "prop": "y",
+   "fig": 3839,
+   "site": 3839.89,
+   "diff": 0.89,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:865",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(9) img",
+   "prop": "width",
+   "fig": 43,
+   "site": 43,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:865",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(9) img",
+   "prop": "height",
+   "fig": 24,
+   "site": 24,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:865",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(9) img",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
+  },
+  {
+   "id": "1:868",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(10) img",
+   "prop": "x",
+   "fig": 427,
+   "site": 427,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:868",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(10) img",
+   "prop": "y",
+   "fig": 3839,
+   "site": 3839.89,
+   "diff": 0.89,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:868",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(10) img",
+   "prop": "width",
+   "fig": 43,
+   "site": 43,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:868",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(10) img",
+   "prop": "height",
+   "fig": 24,
+   "site": 24,
+   "diff": 0,
+   "ok": true,
+   "unit": "px"
+  },
+  {
+   "id": "1:868",
+   "el": "Płatności+Dostawcy",
+   "sel": ".pay li:nth-child(10) img",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
+  },
+  {
    "id": "1:854",
    "el": "Payment+Delivery",
    "sel": ".pay li:nth-child(6)",
@@ -11727,6 +12233,17 @@
    "unit": "px"
   },
   {
+   "id": "1:872",
+   "el": "Dg_icon 2",
+   "sel": ".awards img:nth-child(1)",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
+  },
+  {
    "id": "1:873",
    "el": "orly-oswietlenia 2",
    "sel": ".awards img:nth-child(2)",
@@ -11769,6 +12286,17 @@
    "diff": 0,
    "ok": true,
    "unit": "px"
+  },
+  {
+   "id": "1:873",
+   "el": "orly-oswietlenia 2",
+   "sel": ".awards img:nth-child(2)",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
   },
   {
    "id": "1:874",
@@ -11815,6 +12343,17 @@
    "unit": "px"
   },
   {
+   "id": "1:874",
+   "el": "e-gazele-biznesu-2021 2",
+   "sel": ".awards img:nth-child(3)",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
+  },
+  {
    "id": "1:875",
    "el": "solidna-firma-2021 2",
    "sel": ".awards img:nth-child(4)",
@@ -11857,6 +12396,17 @@
    "diff": 0,
    "ok": true,
    "unit": "px"
+  },
+  {
+   "id": "1:875",
+   "el": "solidna-firma-2021 2",
+   "sel": ".awards img:nth-child(4)",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
   },
   {
    "id": "1:876",
@@ -11903,6 +12453,17 @@
    "unit": "px"
   },
   {
+   "id": "1:876",
+   "el": "polska-gwarancja-jakosci 2",
+   "sel": ".awards img:nth-child(5)",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
+  },
+  {
    "id": "1:877",
    "el": "firma-godna-zaufania 2",
    "sel": ".awards img:nth-child(6)",
@@ -11945,6 +12506,17 @@
    "diff": 0,
    "ok": true,
    "unit": "px"
+  },
+  {
+   "id": "1:877",
+   "el": "firma-godna-zaufania 2",
+   "sel": ".awards img:nth-child(6)",
+   "prop": "saturation (filtr obrazu)",
+   "fig": 0,
+   "site": 0,
+   "diff": 0,
+   "ok": true,
+   "unit": ""
   },
   {
    "id": "1:880",
@@ -13436,22 +14008,22 @@
    "section": "4-footer",
    "top": 3339,
    "height": 709,
-   "identical": 97.05,
-   "close": 97.85
+   "identical": 96.99,
+   "close": 97.88
   },
   {
    "section": "0-full-page",
    "top": 0,
    "height": 4048,
-   "identical": 85.69,
-   "close": 90.02
+   "identical": 85.68,
+   "close": 90.03
   }
  ],
  "interactions": [
   {
    "name": "Pasek postępu wypełnia się liniowo (po ~1,5 s ≈ 50%)",
    "pass": true,
-   "detail": "scaleX = 0.52"
+   "detail": "scaleX = 0.51"
   },
   {
    "name": "Autoplay: zmiana slajdu po 3 s",

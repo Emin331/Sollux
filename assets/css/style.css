@@ -555,6 +555,8 @@ h1, h2, h3, p { margin: 0; }
 .pay { display: flex; flex-wrap: wrap; gap: 8px; max-width: 317px; }
 .pay li { width: 57px; height: 36px; padding: 6px 7px; border-radius: 4px; }
 .pay img { width: 43px; height: 24px; object-fit: contain; }
+/* Figma: image filter vibrance -1 -> logos fully desaturated */
+.pay img, .awards img { filter: grayscale(1); }
 .awards { display: flex; flex-wrap: wrap; gap: 3px; max-width: 294px; }
 .flags { display: flex; gap: 8px; }
 .flags li { width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; }
